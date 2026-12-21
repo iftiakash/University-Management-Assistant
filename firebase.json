@@ -1,0 +1,25 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "hosting": {
+    "public": "admin-panel",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  },
+  "functions": [
+    {
+      "source": "functions-node",
+      "codebase": "node",
+      "runtime": "nodejs20"
+    },
+    {
+      "source": "functions-python",
+      "codebase": "python",
+      "runtime": "python311"
+    }
+  ]
+}

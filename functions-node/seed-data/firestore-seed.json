@@ -1,0 +1,1301 @@
+{
+  "meta": {
+    "seedName": "campusly_university_seed_v1",
+    "version": "2026-02-23",
+    "timezone": "Asia/Dhaka",
+    "description": "Production-oriented baseline dataset for university assistant and management workflows"
+  },
+  "collections": {
+    "departments": [
+      {
+        "id": "cse",
+        "data": {
+          "code": "CSE",
+          "name": "Computer Science and Engineering",
+          "shortName": "CSE",
+          "faculty": "Faculty of Science and Information Technology",
+          "creditRequirement": 148,
+          "status": "active",
+          "intakeTerms": ["Spring", "Summer", "Fall"],
+          "headName": "Dr. Amina Rahman",
+          "email": "cse.office@diu.edu.bd",
+          "phone": "+8809611790123",
+          "building": "AB4",
+          "createdAt": "2025-12-15T10:00:00+06:00",
+          "updatedAt": "2026-02-15T10:00:00+06:00"
+        }
+      },
+      {
+        "id": "eee",
+        "data": {
+          "code": "EEE",
+          "name": "Electrical and Electronic Engineering",
+          "shortName": "EEE",
+          "faculty": "Faculty of Engineering",
+          "creditRequirement": 154,
+          "status": "active",
+          "intakeTerms": ["Spring", "Summer", "Fall"],
+          "headName": "Dr. Iftekhar Mahmood",
+          "email": "eee.office@diu.edu.bd",
+          "phone": "+8809611790456",
+          "building": "AB5",
+          "createdAt": "2025-12-15T10:00:00+06:00",
+          "updatedAt": "2026-02-15T10:00:00+06:00"
+        }
+      },
+      {
+        "id": "bba",
+        "data": {
+          "code": "BBA",
+          "name": "Business Administration",
+          "shortName": "BBA",
+          "faculty": "Faculty of Business and Entrepreneurship",
+          "creditRequirement": 130,
+          "status": "active",
+          "intakeTerms": ["Spring", "Summer", "Fall"],
+          "headName": "Dr. Farhana Khatun",
+          "email": "bba.office@diu.edu.bd",
+          "phone": "+8809611790789",
+          "building": "AB3",
+          "createdAt": "2025-12-15T10:00:00+06:00",
+          "updatedAt": "2026-02-15T10:00:00+06:00"
+        }
+      },
+      {
+        "id": "civil",
+        "data": {
+          "code": "CE",
+          "name": "Civil Engineering",
+          "shortName": "Civil",
+          "faculty": "Faculty of Engineering",
+          "creditRequirement": 158,
+          "status": "active",
+          "intakeTerms": ["Spring", "Summer", "Fall"],
+          "headName": "Dr. Shuvro Sen",
+          "email": "civil.office@diu.edu.bd",
+          "phone": "+8809611790321",
+          "building": "AB5",
+          "createdAt": "2025-12-15T10:00:00+06:00",
+          "updatedAt": "2026-02-15T10:00:00+06:00"
+        }
+      },
+      {
+        "id": "english",
+        "data": {
+          "code": "ENG",
+          "name": "English",
+          "shortName": "English",
+          "faculty": "Faculty of Humanities and Social Sciences",
+          "creditRequirement": 124,
+          "status": "active",
+          "intakeTerms": ["Spring", "Summer", "Fall"],
+          "headName": "Dr. Nusrat Jahan",
+          "email": "english.office@diu.edu.bd",
+          "phone": "+8809611790765",
+          "building": "AB2",
+          "createdAt": "2025-12-15T10:00:00+06:00",
+          "updatedAt": "2026-02-15T10:00:00+06:00"
+        }
+      }
+    ],
+    "notice_sources": [
+      {
+        "id": "diu_main_website",
+        "data": {
+          "name": "DIU Main Website",
+          "type": "website",
+          "domain": "daffodilvarsity.edu.bd",
+          "collectionTarget": "recent_notifications",
+          "isVerified": true,
+          "syncFrequency": "daily",
+          "status": "active"
+        }
+      },
+      {
+        "id": "cse_department_page",
+        "data": {
+          "name": "CSE Department Notice",
+          "type": "department",
+          "domain": "cse.diu.edu.bd",
+          "collectionTarget": "recent_notifications",
+          "isVerified": true,
+          "syncFrequency": "daily",
+          "status": "active"
+        }
+      },
+      {
+        "id": "eee_department_page",
+        "data": {
+          "name": "EEE Department Notice",
+          "type": "department",
+          "domain": "eee.diu.edu.bd",
+          "collectionTarget": "recent_notifications",
+          "isVerified": true,
+          "syncFrequency": "daily",
+          "status": "active"
+        }
+      },
+      {
+        "id": "robotics_club_fb",
+        "data": {
+          "name": "DIU Robotics Club",
+          "type": "facebook_page",
+          "domain": "facebook.com",
+          "collectionTarget": "club_activities",
+          "isVerified": true,
+          "syncFrequency": "daily",
+          "status": "active"
+        }
+      },
+      {
+        "id": "acm_club_fb",
+        "data": {
+          "name": "DIU ACM Programming Club",
+          "type": "facebook_page",
+          "domain": "facebook.com",
+          "collectionTarget": "club_activities",
+          "isVerified": true,
+          "syncFrequency": "daily",
+          "status": "active"
+        }
+      }
+    ],
+    "admission_contacts": [
+      {
+        "id": "cse",
+        "data": {
+          "department": "CSE",
+          "email": "admission.cse@diu.edu.bd",
+          "phone": "+8809611791001",
+          "officeHour": "Sun-Thu, 9:00 AM - 5:00 PM",
+          "building": "AB4",
+          "room": "4F-Admissions-Desk",
+          "updatedAt": "2026-02-10"
+        }
+      },
+      {
+        "id": "eee",
+        "data": {
+          "department": "EEE",
+          "email": "admission.eee@diu.edu.bd",
+          "phone": "+8809611791002",
+          "officeHour": "Sun-Thu, 9:00 AM - 5:00 PM",
+          "building": "AB5",
+          "room": "3F-Admissions-Desk",
+          "updatedAt": "2026-02-10"
+        }
+      },
+      {
+        "id": "bba",
+        "data": {
+          "department": "BBA",
+          "email": "admission.bba@diu.edu.bd",
+          "phone": "+8809611791003",
+          "officeHour": "Sun-Thu, 9:00 AM - 5:00 PM",
+          "building": "AB3",
+          "room": "2F-Admissions-Desk",
+          "updatedAt": "2026-02-10"
+        }
+      },
+      {
+        "id": "civil",
+        "data": {
+          "department": "CIVIL",
+          "email": "admission.civil@diu.edu.bd",
+          "phone": "+8809611791004",
+          "officeHour": "Sun-Thu, 9:00 AM - 5:00 PM",
+          "building": "AB5",
+          "room": "1F-Admissions-Desk",
+          "updatedAt": "2026-02-10"
+        }
+      },
+      {
+        "id": "english",
+        "data": {
+          "department": "ENGLISH",
+          "email": "admission.english@diu.edu.bd",
+          "phone": "+8809611791005",
+          "officeHour": "Sun-Thu, 9:00 AM - 5:00 PM",
+          "building": "AB2",
+          "room": "2F-Admissions-Desk",
+          "updatedAt": "2026-02-10"
+        }
+      }
+    ],
+    "class_routines": [
+      {
+        "id": "cse99_fri_0900_cse491",
+        "data": {
+          "department": "CSE",
+          "batch": "99 Batch",
+          "section": "A",
+          "day": "Friday",
+          "time": "9:00-10:20",
+          "courseCode": "CSE-491",
+          "courseTitle": "Machine Learning",
+          "room": "AB4-710",
+          "facultyId": "f001"
+        }
+      },
+      {
+        "id": "cse99_fri_1030_cse493",
+        "data": {
+          "department": "CSE",
+          "batch": "99 Batch",
+          "section": "A",
+          "day": "Friday",
+          "time": "10:30-11:50",
+          "courseCode": "CSE-493",
+          "courseTitle": "Information Security",
+          "room": "AB4-701",
+          "facultyId": "f004"
+        }
+      },
+      {
+        "id": "cse99_sun_1100_cse495",
+        "data": {
+          "department": "CSE",
+          "batch": "99 Batch",
+          "section": "A",
+          "day": "Sunday",
+          "time": "11:00-12:20",
+          "courseCode": "CSE-495",
+          "courseTitle": "Mobile Application Lab",
+          "room": "AB4-709",
+          "facultyId": "f002"
+        }
+      },
+      {
+        "id": "cse99_mon_0900_cse489",
+        "data": {
+          "department": "CSE",
+          "batch": "99 Batch",
+          "section": "A",
+          "day": "Monday",
+          "time": "9:00-10:20",
+          "courseCode": "CSE-489",
+          "courseTitle": "Cloud Computing",
+          "room": "AB4-703",
+          "facultyId": "f005"
+        }
+      },
+      {
+        "id": "cse100_sat_1000_cse401",
+        "data": {
+          "department": "CSE",
+          "batch": "100 Batch",
+          "section": "B",
+          "day": "Saturday",
+          "time": "10:00-11:20",
+          "courseCode": "CSE-401",
+          "courseTitle": "Compiler Design",
+          "room": "AB4-511",
+          "facultyId": "f003"
+        }
+      },
+      {
+        "id": "cse100_sat_1130_cse403",
+        "data": {
+          "department": "CSE",
+          "batch": "100 Batch",
+          "section": "B",
+          "day": "Saturday",
+          "time": "11:30-12:50",
+          "courseCode": "CSE-403",
+          "courseTitle": "Software Architecture",
+          "room": "AB4-503",
+          "facultyId": "f001"
+        }
+      },
+      {
+        "id": "cse100_tue_0900_cse405",
+        "data": {
+          "department": "CSE",
+          "batch": "100 Batch",
+          "section": "B",
+          "day": "Tuesday",
+          "time": "9:00-10:20",
+          "courseCode": "CSE-405",
+          "courseTitle": "Data Warehousing",
+          "room": "AB4-506",
+          "facultyId": "f002"
+        }
+      },
+      {
+        "id": "eee99_mon_1030_eee421",
+        "data": {
+          "department": "EEE",
+          "batch": "99 Batch",
+          "section": "A",
+          "day": "Monday",
+          "time": "10:30-11:50",
+          "courseCode": "EEE-421",
+          "courseTitle": "Power System II",
+          "room": "AB5-320",
+          "facultyId": "f006"
+        }
+      },
+      {
+        "id": "eee99_wed_0900_eee423",
+        "data": {
+          "department": "EEE",
+          "batch": "99 Batch",
+          "section": "A",
+          "day": "Wednesday",
+          "time": "9:00-10:20",
+          "courseCode": "EEE-423",
+          "courseTitle": "Control Engineering",
+          "room": "AB5-318",
+          "facultyId": "f006"
+        }
+      }
+    ],
+    "exam_schedules": [
+      {
+        "id": "cse99_mid_ml_20260312",
+        "data": {
+          "term": "Spring 2026",
+          "examType": "Midterm",
+          "batch": "99",
+          "day": "Thursday",
+          "date": "2026-03-12",
+          "time": "10:00-12:00",
+          "courseCode": "CSE-491",
+          "courseTitle": "Machine Learning",
+          "room": "AB4-710"
+        }
+      },
+      {
+        "id": "cse99_mid_is_20260314",
+        "data": {
+          "term": "Spring 2026",
+          "examType": "Midterm",
+          "batch": "99",
+          "day": "Saturday",
+          "date": "2026-03-14",
+          "time": "10:00-12:00",
+          "courseCode": "CSE-493",
+          "courseTitle": "Information Security",
+          "room": "AB4-701"
+        }
+      },
+      {
+        "id": "cse99_mid_moblab_20260316",
+        "data": {
+          "term": "Spring 2026",
+          "examType": "Midterm",
+          "batch": "99",
+          "day": "Monday",
+          "date": "2026-03-16",
+          "time": "2:00-4:00",
+          "courseCode": "CSE-495",
+          "courseTitle": "Mobile Application Lab",
+          "room": "AB4-709"
+        }
+      },
+      {
+        "id": "cse99_mid_cloud_20260318",
+        "data": {
+          "term": "Spring 2026",
+          "examType": "Midterm",
+          "batch": "99",
+          "day": "Wednesday",
+          "date": "2026-03-18",
+          "time": "10:00-12:00",
+          "courseCode": "CSE-489",
+          "courseTitle": "Cloud Computing",
+          "room": "AB4-703"
+        }
+      },
+      {
+        "id": "cse100_mid_compiler_20260313",
+        "data": {
+          "term": "Spring 2026",
+          "examType": "Midterm",
+          "batch": "100",
+          "day": "Friday",
+          "date": "2026-03-13",
+          "time": "9:00-11:00",
+          "courseCode": "CSE-401",
+          "courseTitle": "Compiler Design",
+          "room": "AB4-511"
+        }
+      },
+      {
+        "id": "cse100_mid_arch_20260315",
+        "data": {
+          "term": "Spring 2026",
+          "examType": "Midterm",
+          "batch": "100",
+          "day": "Sunday",
+          "date": "2026-03-15",
+          "time": "9:00-11:00",
+          "courseCode": "CSE-403",
+          "courseTitle": "Software Architecture",
+          "room": "AB4-503"
+        }
+      },
+      {
+        "id": "cse100_mid_dwh_20260317",
+        "data": {
+          "term": "Spring 2026",
+          "examType": "Midterm",
+          "batch": "100",
+          "day": "Tuesday",
+          "date": "2026-03-17",
+          "time": "9:00-11:00",
+          "courseCode": "CSE-405",
+          "courseTitle": "Data Warehousing",
+          "room": "AB4-506"
+        }
+      },
+      {
+        "id": "eee99_mid_power_20260319",
+        "data": {
+          "term": "Spring 2026",
+          "examType": "Midterm",
+          "batch": "99",
+          "day": "Thursday",
+          "date": "2026-03-19",
+          "time": "2:00-4:00",
+          "courseCode": "EEE-421",
+          "courseTitle": "Power System II",
+          "room": "AB5-320"
+        }
+      }
+    ],
+    "bus_schedules": [
+      {
+        "id": "thu_uttara_0730",
+        "data": {
+          "day": "Thursday",
+          "departure": "7:30 AM",
+          "route": "Uttara -> DIU",
+          "pickupPoint": "House Building",
+          "destination": "Permanent Campus",
+          "busNo": "DIU-07"
+        }
+      },
+      {
+        "id": "thu_mirpur_0740",
+        "data": {
+          "day": "Thursday",
+          "departure": "7:40 AM",
+          "route": "Mirpur -> DIU",
+          "pickupPoint": "Mirpur 10",
+          "destination": "Permanent Campus",
+          "busNo": "DIU-12"
+        }
+      },
+      {
+        "id": "thu_dhanmondi_0750",
+        "data": {
+          "day": "Thursday",
+          "departure": "7:50 AM",
+          "route": "Dhanmondi -> DIU",
+          "pickupPoint": "Dhanmondi 27",
+          "destination": "Permanent Campus",
+          "busNo": "DIU-05"
+        }
+      },
+      {
+        "id": "fri_uttara_0730",
+        "data": {
+          "day": "Friday",
+          "departure": "7:30 AM",
+          "route": "Uttara -> DIU",
+          "pickupPoint": "House Building",
+          "destination": "Permanent Campus",
+          "busNo": "DIU-07"
+        }
+      },
+      {
+        "id": "fri_mirpur_0745",
+        "data": {
+          "day": "Friday",
+          "departure": "7:45 AM",
+          "route": "Mirpur -> DIU",
+          "pickupPoint": "Mirpur 10",
+          "destination": "Permanent Campus",
+          "busNo": "DIU-12"
+        }
+      },
+      {
+        "id": "sun_bashundhara_0800",
+        "data": {
+          "day": "Sunday",
+          "departure": "8:00 AM",
+          "route": "Bashundhara -> DIU",
+          "pickupPoint": "Jamuna Future Park Gate",
+          "destination": "Permanent Campus",
+          "busNo": "DIU-15"
+        }
+      },
+      {
+        "id": "sun_jatrabari_0735",
+        "data": {
+          "day": "Sunday",
+          "departure": "7:35 AM",
+          "route": "Jatrabari -> DIU",
+          "pickupPoint": "Jatrabari Mor",
+          "destination": "Permanent Campus",
+          "busNo": "DIU-09"
+        }
+      },
+      {
+        "id": "mon_uttara_0730",
+        "data": {
+          "day": "Monday",
+          "departure": "7:30 AM",
+          "route": "Uttara -> DIU",
+          "pickupPoint": "House Building",
+          "destination": "Permanent Campus",
+          "busNo": "DIU-07"
+        }
+      },
+      {
+        "id": "mon_mohammadpur_0740",
+        "data": {
+          "day": "Monday",
+          "departure": "7:40 AM",
+          "route": "Mohammadpur -> DIU",
+          "pickupPoint": "Shia Masjid",
+          "destination": "Permanent Campus",
+          "busNo": "DIU-04"
+        }
+      },
+      {
+        "id": "tue_uttara_0730",
+        "data": {
+          "day": "Tuesday",
+          "departure": "7:30 AM",
+          "route": "Uttara -> DIU",
+          "pickupPoint": "House Building",
+          "destination": "Permanent Campus",
+          "busNo": "DIU-07"
+        }
+      },
+      {
+        "id": "wed_uttara_0730",
+        "data": {
+          "day": "Wednesday",
+          "departure": "7:30 AM",
+          "route": "Uttara -> DIU",
+          "pickupPoint": "House Building",
+          "destination": "Permanent Campus",
+          "busNo": "DIU-07"
+        }
+      },
+      {
+        "id": "sat_uttara_0800",
+        "data": {
+          "day": "Saturday",
+          "departure": "8:00 AM",
+          "route": "Uttara -> DIU",
+          "pickupPoint": "House Building",
+          "destination": "Permanent Campus",
+          "busNo": "DIU-11"
+        }
+      }
+    ],
+    "faculty_profiles": [
+      {
+        "id": "f001",
+        "data": {
+          "name": "Dr. Md. Abul Hasanath",
+          "designation": "Professor",
+          "department": "Department of CSE",
+          "email": "md.abulhasanath@diu.edu.bd",
+          "phone": "+8801712345678",
+          "officeRoom": "AB4-512",
+          "profileUrl": "https://profile.diu.ac/md.abulhasanath#PersonalInformation",
+          "biography": "Professor focusing on data science, intelligent systems, and software engineering education.",
+          "personalInformation": {
+            "Joining Date": "2005-09-01",
+            "Campus": "DIU Permanent Campus",
+            "Office Hour": "Sun-Tue, 11:00 AM - 1:00 PM"
+          },
+          "education": [
+            "PhD in Computer Science, University of Dhaka",
+            "MSc in Computer Science, University of Dhaka",
+            "BSc in Computer Science and Engineering"
+          ],
+          "researchInterests": [
+            "Machine Learning",
+            "Data Mining",
+            "Educational Technology",
+            "Software Quality Assurance"
+          ],
+          "publications": [
+            "Learning Analytics for Outcome-Based Education (2025)",
+            "Hybrid Recommendation Engine for Academic Advising (2024)",
+            "Predictive Models for Student Performance (2023)"
+          ],
+          "status": "active"
+        }
+      },
+      {
+        "id": "f002",
+        "data": {
+          "name": "Dr. Amina Rahman",
+          "designation": "Professor and Head",
+          "department": "Department of CSE",
+          "email": "amina.rahman@diu.edu.bd",
+          "phone": "+8801812345678",
+          "officeRoom": "AB4-510",
+          "profileUrl": "https://profile.diu.ac/",
+          "biography": "Head of CSE Department working on NLP and AI-enabled learning systems.",
+          "personalInformation": {
+            "Joining Date": "2010-01-15",
+            "Campus": "DIU Permanent Campus",
+            "Office Hour": "Mon-Wed, 2:00 PM - 4:00 PM"
+          },
+          "education": [
+            "PhD in Artificial Intelligence, BUET",
+            "MSc in CSE, BUET",
+            "BSc in CSE, DU"
+          ],
+          "researchInterests": [
+            "Natural Language Processing",
+            "Generative AI",
+            "Human Computer Interaction"
+          ],
+          "publications": [
+            "Bengali Academic NLP Corpus for Universities (2025)",
+            "LLM-Assisted Teaching Framework for Engineering Courses (2024)"
+          ],
+          "status": "active"
+        }
+      },
+      {
+        "id": "f003",
+        "data": {
+          "name": "Dr. Tanzim Mahmud",
+          "designation": "Associate Professor",
+          "department": "Department of CSE",
+          "email": "tanzim.mahmud@diu.edu.bd",
+          "phone": "+8801911112233",
+          "officeRoom": "AB4-503",
+          "profileUrl": "https://profile.diu.ac/",
+          "biography": "Researcher in compiler optimization and systems software.",
+          "personalInformation": {
+            "Joining Date": "2012-05-12",
+            "Campus": "DIU Permanent Campus",
+            "Office Hour": "Tue-Thu, 10:00 AM - 12:00 PM"
+          },
+          "education": [
+            "PhD in Computer Engineering, NUS",
+            "MSc in Software Engineering, AIT",
+            "BSc in CSE, KUET"
+          ],
+          "researchInterests": [
+            "Compiler Optimization",
+            "Distributed Systems"
+          ],
+          "publications": [
+            "Dynamic Optimization for Classroom-scale Cloud Labs (2025)",
+            "Intermediate Representation Simplification in Teaching Compilers (2023)"
+          ],
+          "status": "active"
+        }
+      },
+      {
+        "id": "f004",
+        "data": {
+          "name": "Ms. Nusrat Chowdhury",
+          "designation": "Assistant Professor",
+          "department": "Department of CSE",
+          "email": "nusrat.chowdhury@diu.edu.bd",
+          "phone": "+8801711223344",
+          "officeRoom": "AB4-701",
+          "profileUrl": "https://profile.diu.ac/",
+          "biography": "Focuses on cybersecurity curriculum and secure software engineering.",
+          "personalInformation": {
+            "Joining Date": "2016-02-20",
+            "Campus": "DIU Permanent Campus",
+            "Office Hour": "Sun-Tue, 3:00 PM - 5:00 PM"
+          },
+          "education": [
+            "MSc in Cyber Security, University of Glasgow",
+            "BSc in CSE, BRAC University"
+          ],
+          "researchInterests": [
+            "Applied Cryptography",
+            "Secure Software Development"
+          ],
+          "publications": [
+            "Secure Coding Benchmark for Undergraduate Labs (2024)"
+          ],
+          "status": "active"
+        }
+      },
+      {
+        "id": "f005",
+        "data": {
+          "name": "Mr. Mahfuz Alam",
+          "designation": "Senior Lecturer",
+          "department": "Department of CSE",
+          "email": "mahfuz.alam@diu.edu.bd",
+          "phone": "+8801711887766",
+          "officeRoom": "AB4-703",
+          "profileUrl": "https://profile.diu.ac/",
+          "biography": "Teaches cloud infrastructure, DevOps and backend systems.",
+          "personalInformation": {
+            "Joining Date": "2018-08-10",
+            "Campus": "DIU Permanent Campus",
+            "Office Hour": "Mon-Wed, 12:00 PM - 2:00 PM"
+          },
+          "education": [
+            "MSc in Information Systems, University of Malaya",
+            "BSc in CSE, DIU"
+          ],
+          "researchInterests": [
+            "Cloud-native Education Platforms",
+            "DevOps in Academic Projects"
+          ],
+          "publications": [
+            "Low-Cost Kubernetes Lab for Undergraduate Curriculum (2025)"
+          ],
+          "status": "active"
+        }
+      },
+      {
+        "id": "f006",
+        "data": {
+          "name": "Dr. Iftekhar Mahmood",
+          "designation": "Professor",
+          "department": "Department of EEE",
+          "email": "iftekhar.mahmood@diu.edu.bd",
+          "phone": "+8801722334455",
+          "officeRoom": "AB5-320",
+          "profileUrl": "https://profile.diu.ac/",
+          "biography": "Power systems and control engineering specialist.",
+          "personalInformation": {
+            "Joining Date": "2009-03-14",
+            "Campus": "DIU Permanent Campus",
+            "Office Hour": "Sun-Tue, 1:00 PM - 3:00 PM"
+          },
+          "education": [
+            "PhD in Electrical Engineering, University of Queensland",
+            "MSc in EEE, BUET",
+            "BSc in EEE, BUET"
+          ],
+          "researchInterests": [
+            "Smart Grid",
+            "Power Electronics",
+            "Control Systems"
+          ],
+          "publications": [
+            "Adaptive Control in Grid-Connected Inverters (2024)",
+            "Bangladesh Urban Grid Stability Modeling (2023)"
+          ],
+          "status": "active"
+        }
+      }
+    ],
+    "recent_notifications": [
+      {
+        "id": "notice_20260222_midterm_form",
+        "data": {
+          "title": "Midterm exam form fill-up starts on February 24 and ends February 27",
+          "audience": "Students",
+          "date": "2026-02-22",
+          "source": "DIU Main Website",
+          "sourceUrl": "https://daffodilvarsity.edu.bd/notice/midterm-form-fillup",
+          "verified": true,
+          "category": "Exam",
+          "ingestedAt": "2026-02-22T00:10:00+06:00"
+        }
+      },
+      {
+        "id": "notice_20260221_tuition_payment",
+        "data": {
+          "title": "Spring 2026 tuition payment deadline updated to March 2",
+          "audience": "Students",
+          "date": "2026-02-21",
+          "source": "Accounts Office",
+          "sourceUrl": "https://daffodilvarsity.edu.bd/notice/tuition-deadline",
+          "verified": true,
+          "category": "Finance",
+          "ingestedAt": "2026-02-21T00:12:00+06:00"
+        }
+      },
+      {
+        "id": "notice_20260221_seat_plan",
+        "data": {
+          "title": "CSE 99 batch midterm seat plan published",
+          "audience": "Students",
+          "date": "2026-02-21",
+          "source": "CSE Department Notice",
+          "sourceUrl": "https://cse.diu.edu.bd/notice/cse99-seat-plan",
+          "verified": true,
+          "category": "Exam",
+          "ingestedAt": "2026-02-21T00:14:00+06:00"
+        }
+      },
+      {
+        "id": "notice_20260220_advising_window",
+        "data": {
+          "title": "Academic advising window for Summer 2026 opens from March 5",
+          "audience": "Students",
+          "date": "2026-02-20",
+          "source": "Registrar Office",
+          "sourceUrl": "https://daffodilvarsity.edu.bd/notice/advising-window",
+          "verified": true,
+          "category": "Registration",
+          "ingestedAt": "2026-02-20T00:10:00+06:00"
+        }
+      },
+      {
+        "id": "notice_20260219_lab_maintenance",
+        "data": {
+          "title": "AB4 networking lab maintenance scheduled on February 25",
+          "audience": "All",
+          "date": "2026-02-19",
+          "source": "IT Operations",
+          "sourceUrl": "https://daffodilvarsity.edu.bd/notice/lab-maintenance",
+          "verified": true,
+          "category": "Operations",
+          "ingestedAt": "2026-02-19T00:09:00+06:00"
+        }
+      },
+      {
+        "id": "notice_20260218_faculty_meeting",
+        "data": {
+          "title": "Faculty quality assurance meeting scheduled on February 24",
+          "audience": "Teachers",
+          "date": "2026-02-18",
+          "source": "Academic Council",
+          "sourceUrl": "https://daffodilvarsity.edu.bd/notice/faculty-meeting",
+          "verified": true,
+          "category": "Academic",
+          "ingestedAt": "2026-02-18T00:09:00+06:00"
+        }
+      }
+    ],
+    "club_activities": [
+      {
+        "id": "club_20260222_robotics_workshop",
+        "data": {
+          "platform": "facebook",
+          "entityType": "page",
+          "entityId": "robotics_club_fb",
+          "postId": "rb_220226_01",
+          "title": "Robotics Club Line Follower Bootcamp registration open",
+          "summary": "Hands-on workshop for beginner and intermediate teams, registration closes February 26.",
+          "date": "2026-02-22",
+          "sourceUrl": "https://facebook.com/diurobotics/posts/22022601",
+          "verified": true,
+          "ingestedAt": "2026-02-22T00:20:00+06:00"
+        }
+      },
+      {
+        "id": "club_20260221_acm_contest",
+        "data": {
+          "platform": "facebook",
+          "entityType": "page",
+          "entityId": "acm_club_fb",
+          "postId": "acm_210226_01",
+          "title": "ACM Club onsite contest set for Friday evening",
+          "summary": "Mock ICPC style contest for CSE 98-101 batches, team registration required.",
+          "date": "2026-02-21",
+          "sourceUrl": "https://facebook.com/diuacm/posts/21022601",
+          "verified": true,
+          "ingestedAt": "2026-02-21T00:21:00+06:00"
+        }
+      },
+      {
+        "id": "club_20260220_debate_orientation",
+        "data": {
+          "platform": "facebook",
+          "entityType": "group",
+          "entityId": "debate_club_group",
+          "postId": "deb_200226_01",
+          "title": "Debate Club orientation and recruitment session announced",
+          "summary": "Open session for all departments, bring student ID and previous activity profile.",
+          "date": "2026-02-20",
+          "sourceUrl": "https://facebook.com/groups/diudebate/posts/20022601",
+          "verified": true,
+          "ingestedAt": "2026-02-20T00:22:00+06:00"
+        }
+      },
+      {
+        "id": "club_20260219_volunteer_drive",
+        "data": {
+          "platform": "facebook",
+          "entityType": "page",
+          "entityId": "social_service_club_fb",
+          "postId": "ssc_190226_02",
+          "title": "Social Service Club flood relief volunteer drive",
+          "summary": "Volunteer onboarding and logistics briefing at AB2 Seminar Hall.",
+          "date": "2026-02-19",
+          "sourceUrl": "https://facebook.com/diusocialservice/posts/19022602",
+          "verified": true,
+          "ingestedAt": "2026-02-19T00:22:00+06:00"
+        }
+      }
+    ],
+    "knowledge_chunks": [
+      {
+        "id": "kc_attendance_policy",
+        "data": {
+          "text": "Attendance below 60 percent in a theory course may result in ineligibility for final examination as per academic policy.",
+          "sourceTitle": "Academic Policy Handbook",
+          "freshness": "2026-02-01",
+          "keywords": ["attendance", "policy", "exam", "eligibility"]
+        }
+      },
+      {
+        "id": "kc_exam_form_rule",
+        "data": {
+          "text": "Exam form fill-up must be completed within the announced window. Late submissions require approval from department head.",
+          "sourceTitle": "Registrar Circular",
+          "freshness": "2026-02-21",
+          "keywords": ["exam", "form", "deadline", "registrar"]
+        }
+      },
+      {
+        "id": "kc_add_drop",
+        "data": {
+          "text": "Add or drop requests are processed only during the official registration adjustment period and are not allowed after final lock.",
+          "sourceTitle": "Registration Rules",
+          "freshness": "2026-01-18",
+          "keywords": ["add", "drop", "registration"]
+        }
+      },
+      {
+        "id": "kc_transport_note",
+        "data": {
+          "text": "Bus schedules can change due to traffic restrictions and weather. Always verify the latest daily update before departure.",
+          "sourceTitle": "Transport Operations",
+          "freshness": "2026-02-20",
+          "keywords": ["bus", "schedule", "transport"]
+        }
+      },
+      {
+        "id": "kc_club_policy",
+        "data": {
+          "text": "Club activities must be posted from verified pages only. Unverified event information should be marked as pending verification.",
+          "sourceTitle": "Student Affairs",
+          "freshness": "2026-02-10",
+          "keywords": ["club", "verified", "event", "facebook"]
+        }
+      }
+    ],
+    "deadlines": [
+      {
+        "id": "dl_20260227_midterm_form",
+        "data": {
+          "title": "Midterm Form Fill-up",
+          "category": "Exam",
+          "date": "2026-02-27",
+          "status": "open",
+          "audience": "students",
+          "priority": "high",
+          "reminderDays": [7, 3, 1],
+          "sourceNoticeId": "notice_20260222_midterm_form",
+          "userId": ""
+        }
+      },
+      {
+        "id": "dl_20260302_tuition",
+        "data": {
+          "title": "Spring 2026 Tuition Payment",
+          "category": "Finance",
+          "date": "2026-03-02",
+          "status": "upcoming",
+          "audience": "students",
+          "priority": "high",
+          "reminderDays": [10, 5, 2, 1],
+          "sourceNoticeId": "notice_20260221_tuition_payment",
+          "userId": ""
+        }
+      },
+      {
+        "id": "dl_20260305_advising",
+        "data": {
+          "title": "Academic Advising Start",
+          "category": "Registration",
+          "date": "2026-03-05",
+          "status": "upcoming",
+          "audience": "students",
+          "priority": "medium",
+          "reminderDays": [7, 2],
+          "sourceNoticeId": "notice_20260220_advising_window",
+          "userId": ""
+        }
+      },
+      {
+        "id": "dl_20260224_faculty_meeting",
+        "data": {
+          "title": "Faculty QA Meeting",
+          "category": "Academic",
+          "date": "2026-02-24",
+          "status": "open",
+          "audience": "teachers",
+          "priority": "medium",
+          "reminderDays": [2, 1],
+          "sourceNoticeId": "notice_20260218_faculty_meeting",
+          "userId": ""
+        }
+      }
+    ],
+    "results": [
+      {"id": "r_99001_cse491", "data": {"studentId": "99001", "batch": "99", "subject": "Machine Learning", "score": 84, "cgpa": 3.62}},
+      {"id": "r_99001_cse493", "data": {"studentId": "99001", "batch": "99", "subject": "Information Security", "score": 79, "cgpa": 3.62}},
+      {"id": "r_99001_cse489", "data": {"studentId": "99001", "batch": "99", "subject": "Cloud Computing", "score": 82, "cgpa": 3.62}},
+      {"id": "r_99002_cse491", "data": {"studentId": "99002", "batch": "99", "subject": "Machine Learning", "score": 77, "cgpa": 3.34}},
+      {"id": "r_99002_cse493", "data": {"studentId": "99002", "batch": "99", "subject": "Information Security", "score": 72, "cgpa": 3.34}},
+      {"id": "r_99002_cse489", "data": {"studentId": "99002", "batch": "99", "subject": "Cloud Computing", "score": 74, "cgpa": 3.34}},
+      {"id": "r_99003_cse491", "data": {"studentId": "99003", "batch": "99", "subject": "Machine Learning", "score": 66, "cgpa": 3.02}},
+      {"id": "r_99003_cse493", "data": {"studentId": "99003", "batch": "99", "subject": "Information Security", "score": 61, "cgpa": 3.02}},
+      {"id": "r_99003_cse489", "data": {"studentId": "99003", "batch": "99", "subject": "Cloud Computing", "score": 64, "cgpa": 3.02}},
+      {"id": "r_100001_cse401", "data": {"studentId": "100001", "batch": "100", "subject": "Compiler Design", "score": 75, "cgpa": 3.21}},
+      {"id": "r_100001_cse403", "data": {"studentId": "100001", "batch": "100", "subject": "Software Architecture", "score": 73, "cgpa": 3.21}},
+      {"id": "r_100001_cse405", "data": {"studentId": "100001", "batch": "100", "subject": "Data Warehousing", "score": 68, "cgpa": 3.21}},
+      {"id": "r_100002_cse401", "data": {"studentId": "100002", "batch": "100", "subject": "Compiler Design", "score": 69, "cgpa": 3.05}},
+      {"id": "r_100002_cse403", "data": {"studentId": "100002", "batch": "100", "subject": "Software Architecture", "score": 65, "cgpa": 3.05}},
+      {"id": "r_100002_cse405", "data": {"studentId": "100002", "batch": "100", "subject": "Data Warehousing", "score": 63, "cgpa": 3.05}},
+      {"id": "r_100003_cse401", "data": {"studentId": "100003", "batch": "100", "subject": "Compiler Design", "score": 82, "cgpa": 3.58}},
+      {"id": "r_100003_cse403", "data": {"studentId": "100003", "batch": "100", "subject": "Software Architecture", "score": 85, "cgpa": 3.58}},
+      {"id": "r_100003_cse405", "data": {"studentId": "100003", "batch": "100", "subject": "Data Warehousing", "score": 81, "cgpa": 3.58}},
+      {"id": "r_98001_cse381", "data": {"studentId": "98001", "batch": "98", "subject": "Operating Systems", "score": 86, "cgpa": 3.68}},
+      {"id": "r_98001_cse383", "data": {"studentId": "98001", "batch": "98", "subject": "Computer Networks", "score": 88, "cgpa": 3.68}},
+      {"id": "r_98002_cse381", "data": {"studentId": "98002", "batch": "98", "subject": "Operating Systems", "score": 74, "cgpa": 3.29}},
+      {"id": "r_98002_cse383", "data": {"studentId": "98002", "batch": "98", "subject": "Computer Networks", "score": 71, "cgpa": 3.29}},
+      {"id": "r_97001_cse371", "data": {"studentId": "97001", "batch": "97", "subject": "Theory of Computation", "score": 79, "cgpa": 3.41}},
+      {"id": "r_97001_cse373", "data": {"studentId": "97001", "batch": "97", "subject": "Database Systems", "score": 83, "cgpa": 3.41}},
+      {"id": "r_97002_cse371", "data": {"studentId": "97002", "batch": "97", "subject": "Theory of Computation", "score": 62, "cgpa": 2.94}},
+      {"id": "r_97002_cse373", "data": {"studentId": "97002", "batch": "97", "subject": "Database Systems", "score": 65, "cgpa": 2.94}}
+    ],
+    "subject_performance": [
+      {"id": "machine_learning", "data": {"subject": "Machine Learning", "score": 76, "trendDelta": 5, "updatedAt": "2026-02-22T00:40:00+06:00"}},
+      {"id": "information_security", "data": {"subject": "Information Security", "score": 71, "trendDelta": 2, "updatedAt": "2026-02-22T00:40:00+06:00"}},
+      {"id": "cloud_computing", "data": {"subject": "Cloud Computing", "score": 73, "trendDelta": 3, "updatedAt": "2026-02-22T00:40:00+06:00"}},
+      {"id": "compiler_design", "data": {"subject": "Compiler Design", "score": 75, "trendDelta": 4, "updatedAt": "2026-02-22T00:40:00+06:00"}},
+      {"id": "software_architecture", "data": {"subject": "Software Architecture", "score": 74, "trendDelta": 3, "updatedAt": "2026-02-22T00:40:00+06:00"}},
+      {"id": "data_warehousing", "data": {"subject": "Data Warehousing", "score": 67, "trendDelta": -2, "updatedAt": "2026-02-22T00:40:00+06:00"}}
+    ],
+    "batch_cgpa_stats": [
+      {"id": "batch_98", "data": {"batch": "98", "avgCgpa": 3.49, "students": 226, "updatedAt": "2026-02-22T00:45:00+06:00"}},
+      {"id": "batch_99", "data": {"batch": "99", "avgCgpa": 3.32, "students": 241, "updatedAt": "2026-02-22T00:45:00+06:00"}},
+      {"id": "batch_100", "data": {"batch": "100", "avgCgpa": 3.28, "students": 259, "updatedAt": "2026-02-22T00:45:00+06:00"}},
+      {"id": "batch_97", "data": {"batch": "97", "avgCgpa": 3.11, "students": 203, "updatedAt": "2026-02-22T00:45:00+06:00"}}
+    ],
+    "learning_insights": [
+      {
+        "id": "data_warehousing",
+        "data": {
+          "topic": "Data Warehousing",
+          "riskLevel": "High",
+          "note": "Students are weak in dimensional modeling and star schema based case problems.",
+          "recommendedAction": "Add weekly guided SQL lab with practical datasets.",
+          "updatedAt": "2026-02-22T00:50:00+06:00"
+        }
+      },
+      {
+        "id": "information_security",
+        "data": {
+          "topic": "Information Security",
+          "riskLevel": "Medium",
+          "note": "Common misconceptions in symmetric and asymmetric key exchange scenarios.",
+          "recommendedAction": "Run short scenario-based quizzes before each major topic.",
+          "updatedAt": "2026-02-22T00:50:00+06:00"
+        }
+      },
+      {
+        "id": "theory_of_computation",
+        "data": {
+          "topic": "Theory of Computation",
+          "riskLevel": "Medium",
+          "note": "Conversion between grammar forms and automata remains inconsistent.",
+          "recommendedAction": "Introduce structured practice sheets with solved examples.",
+          "updatedAt": "2026-02-22T00:50:00+06:00"
+        }
+      }
+    ],
+    "student_term_stats": [
+      {
+        "id": "99001_spring_2026",
+        "data": {
+          "studentId": "99001",
+          "batch": "99",
+          "term": "Spring 2026",
+          "cgpa": 3.62,
+          "completedCredits": 136,
+          "attendanceRate": 0.92,
+          "weakSubjects": ["None"],
+          "mentorFacultyId": "f001"
+        }
+      },
+      {
+        "id": "99003_spring_2026",
+        "data": {
+          "studentId": "99003",
+          "batch": "99",
+          "term": "Spring 2026",
+          "cgpa": 3.02,
+          "completedCredits": 129,
+          "attendanceRate": 0.68,
+          "weakSubjects": ["Information Security", "Cloud Computing"],
+          "mentorFacultyId": "f004"
+        }
+      },
+      {
+        "id": "100002_spring_2026",
+        "data": {
+          "studentId": "100002",
+          "batch": "100",
+          "term": "Spring 2026",
+          "cgpa": 3.05,
+          "completedCredits": 112,
+          "attendanceRate": 0.72,
+          "weakSubjects": ["Data Warehousing"],
+          "mentorFacultyId": "f003"
+        }
+      }
+    ],
+    "service_tickets": [
+      {
+        "id": "srv_20260222_1001",
+        "data": {
+          "ticketNo": "SRV-1001",
+          "studentId": "99003",
+          "title": "Transcript name correction",
+          "department": "Registrar",
+          "category": "Transcript",
+          "status": "in-progress",
+          "priority": "medium",
+          "etaDate": "2026-02-25",
+          "createdAt": "2026-02-22T09:20:00+06:00",
+          "updatedAt": "2026-02-23T10:00:00+06:00"
+        }
+      },
+      {
+        "id": "srv_20260222_1002",
+        "data": {
+          "ticketNo": "SRV-1002",
+          "studentId": "100002",
+          "title": "Lost ID card reissue",
+          "department": "Student Affairs",
+          "category": "ID Card",
+          "status": "open",
+          "priority": "high",
+          "etaDate": "2026-02-26",
+          "createdAt": "2026-02-22T11:10:00+06:00",
+          "updatedAt": "2026-02-22T11:10:00+06:00"
+        }
+      },
+      {
+        "id": "srv_20260221_0998",
+        "data": {
+          "ticketNo": "SRV-0998",
+          "studentId": "99001",
+          "title": "Tuition payment ledger mismatch",
+          "department": "Accounts",
+          "category": "Accounts",
+          "status": "resolved",
+          "priority": "high",
+          "etaDate": "2026-02-21",
+          "createdAt": "2026-02-20T14:00:00+06:00",
+          "updatedAt": "2026-02-21T15:30:00+06:00"
+        }
+      }
+    ],
+    "attendance_daily": [
+      {"id": "att_99_2026_02_17", "data": {"batch": "99", "date": "2026-02-17", "attendanceRate": 0.83, "presentCount": 201, "absentCount": 40}},
+      {"id": "att_99_2026_02_18", "data": {"batch": "99", "date": "2026-02-18", "attendanceRate": 0.79, "presentCount": 190, "absentCount": 51}},
+      {"id": "att_99_2026_02_19", "data": {"batch": "99", "date": "2026-02-19", "attendanceRate": 0.81, "presentCount": 195, "absentCount": 46}},
+      {"id": "att_100_2026_02_17", "data": {"batch": "100", "date": "2026-02-17", "attendanceRate": 0.76, "presentCount": 197, "absentCount": 62}},
+      {"id": "att_100_2026_02_18", "data": {"batch": "100", "date": "2026-02-18", "attendanceRate": 0.74, "presentCount": 192, "absentCount": 67}},
+      {"id": "att_100_2026_02_19", "data": {"batch": "100", "date": "2026-02-19", "attendanceRate": 0.71, "presentCount": 184, "absentCount": 75}},
+      {"id": "att_98_2026_02_17", "data": {"batch": "98", "date": "2026-02-17", "attendanceRate": 0.87, "presentCount": 197, "absentCount": 29}},
+      {"id": "att_98_2026_02_18", "data": {"batch": "98", "date": "2026-02-18", "attendanceRate": 0.88, "presentCount": 199, "absentCount": 27}},
+      {"id": "att_98_2026_02_19", "data": {"batch": "98", "date": "2026-02-19", "attendanceRate": 0.86, "presentCount": 194, "absentCount": 32}}
+    ],
+    "risk_alerts": [
+      {
+        "id": "risk_20260223_batch100_attendance",
+        "data": {
+          "date": "2026-02-23",
+          "scope": "batch",
+          "batch": "100",
+          "riskType": "low_attendance",
+          "severity": "high",
+          "metric": "attendanceRate",
+          "metricValue": 0.71,
+          "threshold": 0.75,
+          "recommendedAction": "Schedule mentor call and attendance warning notification",
+          "status": "open"
+        }
+      },
+      {
+        "id": "risk_20260223_batch99_fail_trend",
+        "data": {
+          "date": "2026-02-23",
+          "scope": "batch",
+          "batch": "99",
+          "riskType": "repeated_low_score",
+          "severity": "medium",
+          "metric": "avgScore",
+          "metricValue": 67,
+          "threshold": 70,
+          "recommendedAction": "Arrange remedial classes for information security and cloud computing",
+          "status": "open"
+        }
+      }
+    ],
+    "roles_permissions": [
+      {
+        "id": "student",
+        "data": {
+          "role": "STUDENT",
+          "canReadManagement": false,
+          "canCreateTickets": true,
+          "canEditSchedules": false,
+          "canManageUsers": false
+        }
+      },
+      {
+        "id": "teacher",
+        "data": {
+          "role": "TEACHER",
+          "canReadManagement": true,
+          "canCreateTickets": false,
+          "canEditSchedules": true,
+          "canManageUsers": false
+        }
+      },
+      {
+        "id": "admin",
+        "data": {
+          "role": "ADMIN",
+          "canReadManagement": true,
+          "canCreateTickets": false,
+          "canEditSchedules": true,
+          "canManageUsers": true
+        }
+      }
+    ],
+    "users": [
+      {
+        "id": "replace_with_admin_uid",
+        "data": {
+          "email": "admin@campusly.local",
+          "role": "ADMIN",
+          "status": "active",
+          "displayName": "Campus Administrator"
+        }
+      },
+      {
+        "id": "replace_with_teacher_uid",
+        "data": {
+          "email": "teacher@campusly.local",
+          "role": "TEACHER",
+          "status": "active",
+          "displayName": "Faculty Operator"
+        }
+      }
+    ]
+  }
+}

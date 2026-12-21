@@ -1,0 +1,1002 @@
+{
+  "meta": {
+    "seedName": "campusly_image_extract_v1",
+    "version": "2026-04-08",
+    "timezone": "Asia/Dhaka",
+    "description": "Extracted data from bus schedule and class routine images for Batch E-99, DIU CSE 2nd Shift"
+  },
+  "collections": {
+    "bus_schedules": [
+      {
+        "id": "exam_transport_20250519_pickup_1",
+        "data": {
+          "type": "exam_transport",
+          "university": "Dhaka International University",
+          "campus": "Satarkul, Badda, Dhaka-1212",
+          "scheduleTitle": "পরীক্ষার সময়ে পরিবহন সেবার সময়সূচি",
+          "scheduleTitle_en": "Transport Service Schedule During Exam",
+          "date": "2025-05-19",
+          "dayOfWeek": "Monday",
+          "dayOfWeek_bn": "সোমবার",
+          "direction": "pickup",
+          "route": "Notun Bazar to Campus",
+          "route_bn": "নতুন বাজার টু ক্যাম্পাস",
+          "timeRange": "7:30 AM - 10:30 AM",
+          "details": "10:30 - 500 students",
+          "startTime": "07:30",
+          "endTime": "10:30",
+          "sortOrder": 1
+        }
+      },
+      {
+        "id": "exam_transport_20250519_pickup_2",
+        "data": {
+          "type": "exam_transport",
+          "university": "Dhaka International University",
+          "campus": "Satarkul, Badda, Dhaka-1212",
+          "date": "2025-05-19",
+          "dayOfWeek": "Monday",
+          "dayOfWeek_bn": "সোমবার",
+          "direction": "pickup",
+          "route": "Notun Bazar to Campus",
+          "route_bn": "নতুন বাজার টু ক্যাম্পাস",
+          "timeRange": "12:30 PM - 1:45 PM",
+          "details": "2:00 - 160 students",
+          "startTime": "12:30",
+          "endTime": "13:45",
+          "sortOrder": 2
+        }
+      },
+      {
+        "id": "exam_transport_20250519_pickup_3",
+        "data": {
+          "type": "exam_transport",
+          "university": "Dhaka International University",
+          "campus": "Satarkul, Badda, Dhaka-1212",
+          "date": "2025-05-19",
+          "dayOfWeek": "Monday",
+          "dayOfWeek_bn": "সোমবার",
+          "direction": "pickup",
+          "route": "Notun Bazar to Campus",
+          "route_bn": "নতুন বাজার টু ক্যাম্পাস",
+          "timeRange": "3:00 PM - 3:15 PM",
+          "startTime": "15:00",
+          "endTime": "15:15",
+          "sortOrder": 3
+        }
+      },
+      {
+        "id": "exam_transport_20250519_pickup_4",
+        "data": {
+          "type": "exam_transport",
+          "university": "Dhaka International University",
+          "campus": "Satarkul, Badda, Dhaka-1212",
+          "date": "2025-05-19",
+          "dayOfWeek": "Monday",
+          "dayOfWeek_bn": "সোমবার",
+          "direction": "pickup",
+          "route": "Notun Bazar to Campus",
+          "route_bn": "নতুন বাজার টু ক্যাম্পাস",
+          "timeRange": "4:30 PM - 5:30 PM",
+          "startTime": "16:30",
+          "endTime": "17:30",
+          "sortOrder": 4
+        }
+      },
+      {
+        "id": "exam_transport_20250519_dropoff_1",
+        "data": {
+          "type": "exam_transport",
+          "university": "Dhaka International University",
+          "campus": "Satarkul, Badda, Dhaka-1212",
+          "date": "2025-05-19",
+          "dayOfWeek": "Monday",
+          "dayOfWeek_bn": "সোমবার",
+          "direction": "dropoff",
+          "route": "Campus to Notun Bazar",
+          "route_bn": "ক্যাম্পাস টু নতুন বাজার",
+          "timeRange": "12:00 PM",
+          "details": "11:45 - 77 students",
+          "startTime": "12:00",
+          "endTime": "12:00",
+          "sortOrder": 1
+        }
+      },
+      {
+        "id": "exam_transport_20250519_dropoff_2",
+        "data": {
+          "type": "exam_transport",
+          "university": "Dhaka International University",
+          "campus": "Satarkul, Badda, Dhaka-1212",
+          "date": "2025-05-19",
+          "dayOfWeek": "Monday",
+          "dayOfWeek_bn": "সোমবার",
+          "direction": "dropoff",
+          "route": "Campus to Notun Bazar",
+          "route_bn": "ক্যাম্পাস টু নতুন বাজার",
+          "timeRange": "1:00 PM - 2:00 PM",
+          "startTime": "13:00",
+          "endTime": "14:00",
+          "sortOrder": 2
+        }
+      },
+      {
+        "id": "exam_transport_20250519_dropoff_3",
+        "data": {
+          "type": "exam_transport",
+          "university": "Dhaka International University",
+          "campus": "Satarkul, Badda, Dhaka-1212",
+          "date": "2025-05-19",
+          "dayOfWeek": "Monday",
+          "dayOfWeek_bn": "সোমবার",
+          "direction": "dropoff",
+          "route": "Campus to Notun Bazar",
+          "route_bn": "ক্যাম্পাস টু নতুন বাজার",
+          "timeRange": "3:30 PM - 6:30 PM",
+          "startTime": "15:30",
+          "endTime": "18:30",
+          "sortOrder": 3
+        }
+      },
+      {
+        "id": "exam_transport_20250519_dropoff_4",
+        "data": {
+          "type": "exam_transport",
+          "university": "Dhaka International University",
+          "campus": "Satarkul, Badda, Dhaka-1212",
+          "date": "2025-05-19",
+          "dayOfWeek": "Monday",
+          "dayOfWeek_bn": "সোমবার",
+          "direction": "dropoff",
+          "route": "Campus to Notun Bazar",
+          "route_bn": "ক্যাম্পাস টু নতুন বাজার",
+          "timeRange": "9:30 PM",
+          "startTime": "21:30",
+          "endTime": "21:30",
+          "sortOrder": 4
+        }
+      },
+      {
+        "id": "exam_transport_20250520_pickup_1",
+        "data": {
+          "type": "exam_transport",
+          "university": "Dhaka International University",
+          "campus": "Satarkul, Badda, Dhaka-1212",
+          "date": "2025-05-20",
+          "dayOfWeek": "Tuesday",
+          "dayOfWeek_bn": "মঙ্গলবার",
+          "direction": "pickup",
+          "route": "Notun Bazar to Campus",
+          "route_bn": "নতুন বাজার টু ক্যাম্পাস",
+          "timeRange": "7:30 AM - 2:45 PM",
+          "details": "10:30 - 391, 12:00 - 320, 2:00 - 625, 3:00 - 229 students",
+          "startTime": "07:30",
+          "endTime": "14:45",
+          "sortOrder": 1
+        }
+      },
+      {
+        "id": "exam_transport_20250520_pickup_2",
+        "data": {
+          "type": "exam_transport",
+          "university": "Dhaka International University",
+          "campus": "Satarkul, Badda, Dhaka-1212",
+          "date": "2025-05-20",
+          "dayOfWeek": "Tuesday",
+          "dayOfWeek_bn": "মঙ্গলবার",
+          "direction": "pickup",
+          "route": "Notun Bazar to Campus",
+          "route_bn": "নতুন বাজার টু ক্যাম্পাস",
+          "timeRange": "4:30 PM - 6:00 PM",
+          "details": "6:00 - 220 students",
+          "startTime": "16:30",
+          "endTime": "18:00",
+          "sortOrder": 2
+        }
+      },
+      {
+        "id": "exam_transport_20250520_dropoff_1",
+        "data": {
+          "type": "exam_transport",
+          "university": "Dhaka International University",
+          "campus": "Satarkul, Badda, Dhaka-1212",
+          "date": "2025-05-20",
+          "dayOfWeek": "Tuesday",
+          "dayOfWeek_bn": "মঙ্গলবার",
+          "direction": "dropoff",
+          "route": "Campus to Notun Bazar",
+          "route_bn": "ক্যাম্পাস টু নতুন বাজার",
+          "timeRange": "11:15 AM - 3:30 PM",
+          "startTime": "11:15",
+          "endTime": "15:30",
+          "sortOrder": 1
+        }
+      },
+      {
+        "id": "exam_transport_20250520_dropoff_2",
+        "data": {
+          "type": "exam_transport",
+          "university": "Dhaka International University",
+          "campus": "Satarkul, Badda, Dhaka-1212",
+          "date": "2025-05-20",
+          "dayOfWeek": "Tuesday",
+          "dayOfWeek_bn": "মঙ্গলবার",
+          "direction": "dropoff",
+          "route": "Campus to Notun Bazar",
+          "route_bn": "ক্যাম্পাস টু নতুন বাজার",
+          "timeRange": "4:30 PM - 6:00 PM",
+          "startTime": "16:30",
+          "endTime": "18:00",
+          "sortOrder": 2
+        }
+      },
+      {
+        "id": "exam_transport_20250520_dropoff_3",
+        "data": {
+          "type": "exam_transport",
+          "university": "Dhaka International University",
+          "campus": "Satarkul, Badda, Dhaka-1212",
+          "date": "2025-05-20",
+          "dayOfWeek": "Tuesday",
+          "dayOfWeek_bn": "মঙ্গলবার",
+          "direction": "dropoff",
+          "route": "Campus to Notun Bazar",
+          "route_bn": "ক্যাম্পাস টু নতুন বাজার",
+          "timeRange": "7:00 PM - 9:30 PM",
+          "startTime": "19:00",
+          "endTime": "21:30",
+          "sortOrder": 3
+        }
+      },
+      {
+        "id": "exam_transport_20250521_pickup_1",
+        "data": {
+          "type": "exam_transport",
+          "university": "Dhaka International University",
+          "campus": "Satarkul, Badda, Dhaka-1212",
+          "date": "2025-05-21",
+          "dayOfWeek": "Wednesday",
+          "dayOfWeek_bn": "বুধবার",
+          "direction": "pickup",
+          "route": "Notun Bazar to Campus",
+          "route_bn": "নতুন বাজার টু ক্যাম্পাস",
+          "timeRange": "7:30 AM - 10:30 AM",
+          "details": "10:00 - 50, 10:30 - 950 students",
+          "startTime": "07:30",
+          "endTime": "10:30",
+          "sortOrder": 1
+        }
+      },
+      {
+        "id": "exam_transport_20250521_pickup_2",
+        "data": {
+          "type": "exam_transport",
+          "university": "Dhaka International University",
+          "campus": "Satarkul, Badda, Dhaka-1212",
+          "date": "2025-05-21",
+          "dayOfWeek": "Wednesday",
+          "dayOfWeek_bn": "বুধবার",
+          "direction": "pickup",
+          "route": "Notun Bazar to Campus",
+          "route_bn": "নতুন বাজার টু ক্যাম্পাস",
+          "timeRange": "12:30 PM - 2:00 PM",
+          "details": "2:30 - 270 students",
+          "startTime": "12:30",
+          "endTime": "14:00",
+          "sortOrder": 2
+        }
+      },
+      {
+        "id": "exam_transport_20250521_pickup_3",
+        "data": {
+          "type": "exam_transport",
+          "university": "Dhaka International University",
+          "campus": "Satarkul, Badda, Dhaka-1212",
+          "date": "2025-05-21",
+          "dayOfWeek": "Wednesday",
+          "dayOfWeek_bn": "বুধবার",
+          "direction": "pickup",
+          "route": "Notun Bazar to Campus",
+          "route_bn": "নতুন বাজার টু ক্যাম্পাস",
+          "timeRange": "4:15 PM - 6:15 PM",
+          "details": "5:30 - 452, 6:00 - 754, 6:30 - 278 students",
+          "startTime": "16:15",
+          "endTime": "18:15",
+          "sortOrder": 3
+        }
+      },
+      {
+        "id": "exam_transport_20250521_dropoff_1",
+        "data": {
+          "type": "exam_transport",
+          "university": "Dhaka International University",
+          "campus": "Satarkul, Badda, Dhaka-1212",
+          "date": "2025-05-21",
+          "dayOfWeek": "Wednesday",
+          "dayOfWeek_bn": "বুধবার",
+          "direction": "dropoff",
+          "route": "Campus to Notun Bazar",
+          "route_bn": "ক্যাম্পাস টু নতুন বাজার",
+          "timeRange": "1:00 PM - 2:30 PM",
+          "details": "1:00 - 882 students",
+          "startTime": "13:00",
+          "endTime": "14:30",
+          "sortOrder": 1
+        }
+      },
+      {
+        "id": "exam_transport_20250521_dropoff_2",
+        "data": {
+          "type": "exam_transport",
+          "university": "Dhaka International University",
+          "campus": "Satarkul, Badda, Dhaka-1212",
+          "date": "2025-05-21",
+          "dayOfWeek": "Wednesday",
+          "dayOfWeek_bn": "বুধবার",
+          "direction": "dropoff",
+          "route": "Campus to Notun Bazar",
+          "route_bn": "ক্যাম্পাস টু নতুন বাজার",
+          "timeRange": "5:00 PM - 6:00 PM",
+          "details": "5:00 - 270 students",
+          "startTime": "17:00",
+          "endTime": "18:00",
+          "sortOrder": 2
+        }
+      },
+      {
+        "id": "exam_transport_20250521_dropoff_3",
+        "data": {
+          "type": "exam_transport",
+          "university": "Dhaka International University",
+          "campus": "Satarkul, Badda, Dhaka-1212",
+          "date": "2025-05-21",
+          "dayOfWeek": "Wednesday",
+          "dayOfWeek_bn": "বুধবার",
+          "direction": "dropoff",
+          "route": "Campus to Notun Bazar",
+          "route_bn": "ক্যাম্পাস টু নতুন বাজার",
+          "timeRange": "7:45 PM - 9:30 PM",
+          "details": "7:30 - 278, 8:00 - 452, 8:30 - 754 students",
+          "startTime": "19:45",
+          "endTime": "21:30",
+          "sortOrder": 3
+        }
+      },
+      {
+        "id": "exam_transport_20250522_pickup_1",
+        "data": {
+          "type": "exam_transport",
+          "university": "Dhaka International University",
+          "campus": "Satarkul, Badda, Dhaka-1212",
+          "date": "2025-05-22",
+          "dayOfWeek": "Thursday",
+          "dayOfWeek_bn": "বৃহস্পতিবার",
+          "direction": "pickup",
+          "route": "Notun Bazar to Campus",
+          "route_bn": "নতুন বাজার টু ক্যাম্পাস",
+          "timeRange": "7:30 AM - 10:00 AM",
+          "details": "10:00 - 50, 10:30 - 690 students",
+          "startTime": "07:30",
+          "endTime": "10:00",
+          "sortOrder": 1
+        }
+      },
+      {
+        "id": "exam_transport_20250522_pickup_2",
+        "data": {
+          "type": "exam_transport",
+          "university": "Dhaka International University",
+          "campus": "Satarkul, Badda, Dhaka-1212",
+          "date": "2025-05-22",
+          "dayOfWeek": "Thursday",
+          "dayOfWeek_bn": "বৃহস্পতিবার",
+          "direction": "pickup",
+          "route": "Notun Bazar to Campus",
+          "route_bn": "নতুন বাজার টু ক্যাম্পাস",
+          "timeRange": "11:00 AM - 1:30 PM",
+          "details": "12:00 - 250 students",
+          "startTime": "11:00",
+          "endTime": "13:30",
+          "sortOrder": 2
+        }
+      },
+      {
+        "id": "exam_transport_20250522_pickup_3",
+        "data": {
+          "type": "exam_transport",
+          "university": "Dhaka International University",
+          "campus": "Satarkul, Badda, Dhaka-1212",
+          "date": "2025-05-22",
+          "dayOfWeek": "Thursday",
+          "dayOfWeek_bn": "বৃহস্পতিবার",
+          "direction": "pickup",
+          "route": "Notun Bazar to Campus",
+          "route_bn": "নতুন বাজার টু ক্যাম্পাস",
+          "timeRange": "5:00 PM - 5:45 PM",
+          "startTime": "17:00",
+          "endTime": "17:45",
+          "sortOrder": 3
+        }
+      },
+      {
+        "id": "exam_transport_20250522_dropoff_1",
+        "data": {
+          "type": "exam_transport",
+          "university": "Dhaka International University",
+          "campus": "Satarkul, Badda, Dhaka-1212",
+          "date": "2025-05-22",
+          "dayOfWeek": "Thursday",
+          "dayOfWeek_bn": "বৃহস্পতিবার",
+          "direction": "dropoff",
+          "route": "Campus to Notun Bazar",
+          "route_bn": "ক্যাম্পাস টু নতুন বাজার",
+          "timeRange": "1:00 PM - 2:30 PM",
+          "startTime": "13:00",
+          "endTime": "14:30",
+          "sortOrder": 1
+        }
+      },
+      {
+        "id": "exam_transport_20250522_dropoff_2",
+        "data": {
+          "type": "exam_transport",
+          "university": "Dhaka International University",
+          "campus": "Satarkul, Badda, Dhaka-1212",
+          "date": "2025-05-22",
+          "dayOfWeek": "Thursday",
+          "dayOfWeek_bn": "বৃহস্পতিবার",
+          "direction": "dropoff",
+          "route": "Campus to Notun Bazar",
+          "route_bn": "ক্যাম্পাস টু নতুন বাজার",
+          "timeRange": "5:00 PM - 6:15 PM",
+          "startTime": "17:00",
+          "endTime": "18:15",
+          "sortOrder": 2
+        }
+      },
+      {
+        "id": "exam_transport_20250522_dropoff_3",
+        "data": {
+          "type": "exam_transport",
+          "university": "Dhaka International University",
+          "campus": "Satarkul, Badda, Dhaka-1212",
+          "date": "2025-05-22",
+          "dayOfWeek": "Thursday",
+          "dayOfWeek_bn": "বৃহস্পতিবার",
+          "direction": "dropoff",
+          "route": "Campus to Notun Bazar",
+          "route_bn": "ক্যাম্পাস টু নতুন বাজার",
+          "timeRange": "8:30 PM - 9:30 PM",
+          "startTime": "20:30",
+          "endTime": "21:30",
+          "sortOrder": 3
+        }
+      }
+    ],
+    "class_routines": [
+      {
+        "id": "cse_e99_sem10_fri_p1p2_cse410",
+        "data": {
+          "university": "Dhaka International University",
+          "department": "CSE",
+          "shift": "2nd",
+          "batch": "E-99",
+          "semester": 10,
+          "semesterLabel": "Summer-2025",
+          "students": 29,
+          "room": "Lab-5",
+          "courseCoordinator": "Md. Raiyanul Islam",
+          "day": "Friday",
+          "time": "2:00-3:40",
+          "periods": "1st-2nd",
+          "courseCode": "CSE-410",
+          "courseTitle": "E-Commerce & Web Engineering Lab",
+          "teacher": "Amrita Das Tipu",
+          "teacherDesignation": "Lecturer",
+          "isLab": true,
+          "labRoom": "Lab-5"
+        }
+      },
+      {
+        "id": "cse_e99_sem10_fri_p3p4_cse402",
+        "data": {
+          "university": "Dhaka International University",
+          "department": "CSE",
+          "shift": "2nd",
+          "batch": "E-99",
+          "semester": 10,
+          "semesterLabel": "Summer-2025",
+          "students": 29,
+          "room": "Lab-5",
+          "courseCoordinator": "Md. Raiyanul Islam",
+          "day": "Friday",
+          "time": "3:40-5:20",
+          "periods": "3rd-4th",
+          "courseCode": "CSE-402",
+          "courseTitle": "Compiler Design Lab",
+          "teacher": "Md. Ayon Mia",
+          "teacherDesignation": "Lecturer",
+          "isLab": true,
+          "labRoom": "Lab-5"
+        }
+      },
+      {
+        "id": "cse_e99_sem10_fri_p5p6_cse404",
+        "data": {
+          "university": "Dhaka International University",
+          "department": "CSE",
+          "shift": "2nd",
+          "batch": "E-99",
+          "semester": 10,
+          "semesterLabel": "Summer-2025",
+          "students": 29,
+          "room": "Lab-5",
+          "courseCoordinator": "Md. Raiyanul Islam",
+          "day": "Friday",
+          "time": "5:20-7:00",
+          "periods": "5th-6th",
+          "courseCode": "CSE-404",
+          "courseTitle": "Peripherals & Interfacing Lab",
+          "teacher": "Md. Toufiqur Rahman",
+          "teacherDesignation": "Lecturer",
+          "isLab": true,
+          "labRoom": "Lab-5"
+        }
+      },
+      {
+        "id": "cse_e99_sem10_fri_p7p8_cse403",
+        "data": {
+          "university": "Dhaka International University",
+          "department": "CSE",
+          "shift": "2nd",
+          "batch": "E-99",
+          "semester": 10,
+          "semesterLabel": "Summer-2025",
+          "students": 29,
+          "room": "L-5",
+          "courseCoordinator": "Md. Raiyanul Islam",
+          "day": "Friday",
+          "time": "7:00-8:40",
+          "periods": "7th-8th",
+          "courseCode": "CSE-403",
+          "courseTitle": "Peripherals & Interfacing",
+          "teacher": "Md. Toufiqur Rahman",
+          "teacherDesignation": "Lecturer",
+          "isLab": false
+        }
+      },
+      {
+        "id": "cse_e99_sem10_tue_p1p2_cse409",
+        "data": {
+          "university": "Dhaka International University",
+          "department": "CSE",
+          "shift": "2nd",
+          "batch": "E-99",
+          "semester": 10,
+          "semesterLabel": "Summer-2025",
+          "students": 29,
+          "room": "L-5",
+          "courseCoordinator": "Md. Raiyanul Islam",
+          "day": "Tuesday",
+          "time": "6:00-7:40",
+          "periods": "1st-2nd",
+          "courseCode": "CSE-409",
+          "courseTitle": "E-Commerce & Web Engineering",
+          "teacher": "Amrita Das Tipu",
+          "teacherDesignation": "Lecturer",
+          "isLab": false
+        }
+      },
+      {
+        "id": "cse_e99_sem10_tue_p3p4_cse401",
+        "data": {
+          "university": "Dhaka International University",
+          "department": "CSE",
+          "shift": "2nd",
+          "batch": "E-99",
+          "semester": 10,
+          "semesterLabel": "Summer-2025",
+          "students": 29,
+          "room": "L-5",
+          "courseCoordinator": "Md. Raiyanul Islam",
+          "day": "Tuesday",
+          "time": "7:40-9:20",
+          "periods": "3rd-4th",
+          "courseCode": "CSE-401",
+          "courseTitle": "Compiler Design",
+          "teacher": "Md. Ayon Mia",
+          "teacherDesignation": "Lecturer",
+          "isLab": false
+        }
+      },
+      {
+        "id": "cse_e99_sem10_wed_p1_cse401",
+        "data": {
+          "university": "Dhaka International University",
+          "department": "CSE",
+          "shift": "2nd",
+          "batch": "E-99",
+          "semester": 10,
+          "semesterLabel": "Summer-2025",
+          "students": 29,
+          "room": "L-5",
+          "courseCoordinator": "Md. Raiyanul Islam",
+          "day": "Wednesday",
+          "time": "6:00-6:50",
+          "periods": "1st",
+          "courseCode": "CSE-401",
+          "courseTitle": "Compiler Design",
+          "teacher": "Md. Ayon Mia",
+          "teacherDesignation": "Lecturer",
+          "isLab": false
+        }
+      },
+      {
+        "id": "cse_e99_sem10_wed_p2_cse403",
+        "data": {
+          "university": "Dhaka International University",
+          "department": "CSE",
+          "shift": "2nd",
+          "batch": "E-99",
+          "semester": 10,
+          "semesterLabel": "Summer-2025",
+          "students": 29,
+          "room": "L-5",
+          "courseCoordinator": "Md. Raiyanul Islam",
+          "day": "Wednesday",
+          "time": "6:50-7:40",
+          "periods": "2nd",
+          "courseCode": "CSE-403",
+          "courseTitle": "Peripherals & Interfacing",
+          "teacher": "Md. Toufiqur Rahman",
+          "teacherDesignation": "Lecturer",
+          "isLab": false
+        }
+      },
+      {
+        "id": "cse_e99_sem10_wed_p3_cse409",
+        "data": {
+          "university": "Dhaka International University",
+          "department": "CSE",
+          "shift": "2nd",
+          "batch": "E-99",
+          "semester": 10,
+          "semesterLabel": "Summer-2025",
+          "students": 29,
+          "room": "L-5",
+          "courseCoordinator": "Md. Raiyanul Islam",
+          "day": "Wednesday",
+          "time": "7:40-8:30",
+          "periods": "3rd",
+          "courseCode": "CSE-409",
+          "courseTitle": "E-Commerce & Web Engineering",
+          "teacher": "Amrita Das Tipu",
+          "teacherDesignation": "Lecturer",
+          "isLab": false
+        }
+      },
+      {
+        "id": "cse_e99_sem12_fri_p1p2_cse420",
+        "data": {
+          "university": "Dhaka International University",
+          "department": "CSE",
+          "shift": "2nd",
+          "batch": "E-99",
+          "semester": 12,
+          "semesterLabel": "Spring-2026",
+          "students": 29,
+          "room": "Lab-5",
+          "courseCoordinator": "Md. Maruf Ahmed",
+          "day": "Friday",
+          "time": "3:40-5:20",
+          "periods": "1st-2nd",
+          "courseCode": "CSE-420",
+          "courseTitle": "Image Processing Lab",
+          "teacher": "Md. Muksit Ul Islam",
+          "teacherDesignation": "Lecturer",
+          "isLab": true,
+          "labRoom": "Lab-5"
+        }
+      },
+      {
+        "id": "cse_e99_sem12_fri_p3p4_cse419",
+        "data": {
+          "university": "Dhaka International University",
+          "department": "CSE",
+          "shift": "2nd",
+          "batch": "E-99",
+          "semester": 12,
+          "semesterLabel": "Spring-2026",
+          "students": 29,
+          "room": "604",
+          "courseCoordinator": "Md. Maruf Ahmed",
+          "day": "Friday",
+          "time": "5:20-7:00",
+          "periods": "3rd-4th",
+          "courseCode": "CSE-419",
+          "courseTitle": "Image Processing",
+          "teacher": "Md. Muksit Ul Islam",
+          "teacherDesignation": "Lecturer",
+          "isLab": false
+        }
+      }
+    ],
+    "academic_calendars": [
+      {
+        "id": "cse_e99_sem10_summer2025",
+        "data": {
+          "university": "Dhaka International University",
+          "department": "CSE",
+          "shift": "2nd",
+          "batch": "E-99",
+          "semester": 10,
+          "semesterLabel": "Summer-2025",
+          "courseCoordinator": "Md. Raiyanul Islam",
+          "events": [
+            {"event": "Class Commencement", "date": "2025-05-06"},
+            {"event": "Eid-Ul-Azha", "startDate": "2025-06-05", "endDate": "2025-06-12"},
+            {"event": "50% Semester Tuition Fees Payment (Before Midterm)", "date": "2025-06-25"},
+            {"event": "Mid-term Exam", "startDate": "2025-07-02", "endDate": "2025-07-10"},
+            {"event": "Mid-term Result Publishing", "date": "2025-07-13"},
+            {"event": "Mid-term Retake", "startDate": "2025-07-15", "endDate": "2025-07-20"},
+            {"event": "Semester Final Tuition Fee Payment Last Date", "date": "2025-08-12"},
+            {"event": "Class Closing", "date": "2025-08-15"},
+            {"event": "Semester Final Exam", "startDate": "2025-08-18", "endDate": "2025-08-26"},
+            {"event": "Result Publishing", "date": "2025-08-29"},
+            {"event": "Tabulation Submission to Controller Office", "date": "2025-08-31"},
+            {"event": "Course Distribution for Next Semester", "startDate": "2025-08-15", "endDate": "2025-08-17"},
+            {"event": "Next Semester Class Commencement", "date": "2025-09-01"}
+          ],
+          "markDistribution": {
+            "midTermExam": 20,
+            "assignmentClassStudy": 10,
+            "classParticipationPresentation": 10,
+            "attendanceBehavior": 10,
+            "semesterFinal": 50
+          },
+          "courses": [
+            {"code": "CSE-401", "name": "Compiler Design", "teacher": "Md. Ayon Mia", "designation": "Lecturer"},
+            {"code": "CSE-402", "name": "Compiler Design Lab", "teacher": "Md. Ayon Mia", "designation": "Lecturer"},
+            {"code": "CSE-403", "name": "Peripherals & Interfacing", "teacher": "Md. Toufiqur Rahman", "designation": "Lecturer"},
+            {"code": "CSE-404", "name": "Peripherals & Interfacing Lab", "teacher": "Md. Toufiqur Rahman", "designation": "Lecturer"},
+            {"code": "CSE-409", "name": "E-Commerce & Web Engineering", "teacher": "Amrita Das Tipu", "designation": "Lecturer"},
+            {"code": "CSE-410", "name": "E-Commerce & Web Engineering Lab", "teacher": "Amrita Das Tipu", "designation": "Lecturer"}
+          ],
+          "registrarInfo": {
+            "name": "Md. Farizul Hoque",
+            "title": "Deputy Registrar (Academic)",
+            "university": "Dhaka International University",
+            "phone": "01914-198040"
+          },
+          "departmentLinks": {
+            "website": "www.diu.ac/Cse",
+            "email": "aminul@diu.ac",
+            "facebookGroup": "https://www.facebook.com/groups/1726307134294635/learning_content"
+          }
+        }
+      },
+      {
+        "id": "cse_e99_sem12_spring2026",
+        "data": {
+          "university": "Dhaka International University",
+          "department": "CSE",
+          "shift": "2nd",
+          "batch": "E-99",
+          "semester": 12,
+          "semesterLabel": "Spring-2026",
+          "courseCoordinator": "Md. Maruf Ahmed",
+          "events": [
+            {"event": "Class Commencement", "date": "2026-01-01"},
+            {"event": "50% Semester Tuition Fees Payment (Before Midterm)", "date": "2026-02-08"},
+            {"event": "Mid-term Exam", "date": "2026-02-19"},
+            {"event": "Mid-term Retake", "startDate": "2026-03-04", "endDate": "2026-03-07"},
+            {"event": "Mid-term Result Publishing", "date": "2026-03-08"},
+            {"event": "Eid Ul-Fitr", "startDate": "2026-03-13", "endDate": "2026-03-22"},
+            {"event": "Semester Final Tuition Fee Payment Last Date", "date": "2026-04-08"},
+            {"event": "Class Closing", "date": "2026-04-18"},
+            {"event": "Semester Final Exam", "date": "2026-04-23"},
+            {"event": "Result Publishing", "date": "2026-05-03"},
+            {"event": "Tabulation Submission to Controller Office", "date": "2026-05-05"},
+            {"event": "Course Distribution for Next Semester", "date": "2026-04-08"},
+            {"event": "Next Semester Class Starting", "date": "2026-05-02"}
+          ],
+          "markDistribution": {
+            "midTermExam": 20,
+            "assignmentClassStudy": 10,
+            "classParticipationPresentation": 10,
+            "attendanceBehavior": 10,
+            "semesterFinal": 50
+          },
+          "courses": [
+            {"code": "CSE-419", "name": "Image Processing", "teacher": "Md. Muksit Ul Islam", "designation": "Lecturer"},
+            {"code": "CSE-420", "name": "Image Processing Lab", "teacher": "Md. Muksit Ul Islam", "designation": "Lecturer"},
+            {"code": "CSE-425", "name": "Project Work", "teacher": "", "designation": ""}
+          ],
+          "registrarInfo": {
+            "name": "Md. Farizul Hoque",
+            "title": "Deputy Registrar (Academic)",
+            "university": "Dhaka International University",
+            "phone": "01914-198040"
+          },
+          "departmentLinks": {
+            "website": "www.diu.ac/Cse",
+            "email": "aminul@diu.ac",
+            "facebookGroup": "https://www.facebook.com/groups/1726307134294635/learning_content"
+          }
+        }
+      }
+    ],
+    "knowledge_chunks": [
+      {
+        "id": "kc_exam_bus_schedule_may2025_overview",
+        "data": {
+          "text": "DIU exam transport schedule for May 19-22, 2025. Bus service runs between Notun Bazar and Satarkul Campus during exam period. Route: Notun Bazar to Campus (pickup) and Campus to Notun Bazar (dropoff). Dates covered: Monday May 19, Tuesday May 20, Wednesday May 21, Thursday May 22, 2025.",
+          "sourceTitle": "Exam Transport Schedule May 2025",
+          "category": "bus_schedule",
+          "freshness": "2025-05-19",
+          "keywords": ["bus", "transport", "exam", "schedule", "notun bazar", "campus", "pickup", "dropoff", "may 2025"]
+        }
+      },
+      {
+        "id": "kc_exam_bus_monday_may19",
+        "data": {
+          "text": "Monday May 19, 2025 exam bus schedule: PICKUP (Notun Bazar to Campus): 7:30 AM - 10:30 AM (500 students by 10:30), 12:30 PM - 1:45 PM (160 students by 2:00), 3:00 PM - 3:15 PM, 4:30 PM - 5:30 PM. DROPOFF (Campus to Notun Bazar): 12:00 PM (77 students from 11:45), 1:00 PM - 2:00 PM, 3:30 PM - 6:30 PM, 9:30 PM.",
+          "sourceTitle": "Exam Transport Schedule May 2025",
+          "category": "bus_schedule",
+          "freshness": "2025-05-19",
+          "keywords": ["bus", "monday", "may 19", "pickup", "dropoff", "notun bazar", "exam transport", "সোমবার"]
+        }
+      },
+      {
+        "id": "kc_exam_bus_tuesday_may20",
+        "data": {
+          "text": "Tuesday May 20, 2025 exam bus schedule: PICKUP (Notun Bazar to Campus): 7:30 AM - 2:45 PM (391 students by 10:30, 320 by 12:00, 625 by 2:00, 229 by 3:00), 4:30 PM - 6:00 PM (220 students by 6:00). DROPOFF (Campus to Notun Bazar): 11:15 AM - 3:30 PM, 4:30 PM - 6:00 PM, 7:00 PM - 9:30 PM.",
+          "sourceTitle": "Exam Transport Schedule May 2025",
+          "category": "bus_schedule",
+          "freshness": "2025-05-20",
+          "keywords": ["bus", "tuesday", "may 20", "pickup", "dropoff", "notun bazar", "exam transport", "মঙ্গলবার"]
+        }
+      },
+      {
+        "id": "kc_exam_bus_wednesday_may21",
+        "data": {
+          "text": "Wednesday May 21, 2025 exam bus schedule: PICKUP (Notun Bazar to Campus): 7:30 AM - 10:30 AM (50 students by 10:00, 950 by 10:30), 12:30 PM - 2:00 PM (270 students by 2:30), 4:15 PM - 6:15 PM (452 by 5:30, 754 by 6:00, 278 by 6:30). DROPOFF (Campus to Notun Bazar): 1:00 PM - 2:30 PM (882 students by 1:00), 5:00 PM - 6:00 PM (270 students), 7:45 PM - 9:30 PM (278 by 7:30, 452 by 8:00, 754 by 8:30).",
+          "sourceTitle": "Exam Transport Schedule May 2025",
+          "category": "bus_schedule",
+          "freshness": "2025-05-21",
+          "keywords": ["bus", "wednesday", "may 21", "pickup", "dropoff", "notun bazar", "exam transport", "বুধবার"]
+        }
+      },
+      {
+        "id": "kc_exam_bus_thursday_may22",
+        "data": {
+          "text": "Thursday May 22, 2025 exam bus schedule: PICKUP (Notun Bazar to Campus): 7:30 AM - 10:00 AM (50 students by 10:00, 690 by 10:30), 11:00 AM - 1:30 PM (250 students by 12:00), 5:00 PM - 5:45 PM. DROPOFF (Campus to Notun Bazar): 1:00 PM - 2:30 PM, 5:00 PM - 6:15 PM, 8:30 PM - 9:30 PM.",
+          "sourceTitle": "Exam Transport Schedule May 2025",
+          "category": "bus_schedule",
+          "freshness": "2025-05-22",
+          "keywords": ["bus", "thursday", "may 22", "pickup", "dropoff", "notun bazar", "exam transport", "বৃহস্পতিবার"]
+        }
+      },
+      {
+        "id": "kc_class_routine_sem10_overview",
+        "data": {
+          "text": "Class routine for Batch E-99, CSE Department, 2nd Shift, Semester 10 (Summer-2025). Room L-5. Course Coordinator: Md. Raiyanul Islam, Lecturer. Students: 29. Class days: Friday (2:00 PM - 8:40 PM), Tuesday (6:00 PM - 9:20 PM), Wednesday (6:00 PM - 8:30 PM). Courses: CSE-401 Compiler Design, CSE-402 Compiler Design Lab, CSE-403 Peripherals & Interfacing, CSE-404 Peripherals & Interfacing Lab, CSE-409 E-Commerce & Web Engineering, CSE-410 E-Commerce & Web Engineering Lab.",
+          "sourceTitle": "Class Routine Semester 10 Summer 2025",
+          "category": "class_routine",
+          "freshness": "2025-05-06",
+          "keywords": ["class", "routine", "semester 10", "summer 2025", "E-99", "CSE", "2nd shift", "schedule", "timetable"]
+        }
+      },
+      {
+        "id": "kc_class_routine_sem10_friday",
+        "data": {
+          "text": "Friday class schedule for Batch E-99, Semester 10 (Summer-2025): Period 1-2 (2:00-3:40) CSE-410 E-Commerce & Web Engineering Lab in Lab-5 by Amrita Das Tipu. Period 3-4 (3:40-5:20) CSE-402 Compiler Design Lab in Lab-5 by Md. Ayon Mia. Period 5-6 (5:20-7:00) CSE-404 Peripherals & Interfacing Lab in Lab-5 by Md. Toufiqur Rahman. Period 7-8 (7:00-8:40) CSE-403 Peripherals & Interfacing by Md. Toufiqur Rahman.",
+          "sourceTitle": "Class Routine Semester 10 Summer 2025",
+          "category": "class_routine",
+          "freshness": "2025-05-06",
+          "keywords": ["friday", "class", "lab", "CSE-410", "CSE-402", "CSE-404", "CSE-403", "শুক্রবার"]
+        }
+      },
+      {
+        "id": "kc_class_routine_sem10_tuesday",
+        "data": {
+          "text": "Tuesday class schedule for Batch E-99, Semester 10 (Summer-2025): Period 1-2 (6:00-7:40) CSE-409 E-Commerce & Web Engineering by Amrita Das Tipu. Period 3-4 (7:40-9:20) CSE-401 Compiler Design by Md. Ayon Mia.",
+          "sourceTitle": "Class Routine Semester 10 Summer 2025",
+          "category": "class_routine",
+          "freshness": "2025-05-06",
+          "keywords": ["tuesday", "class", "CSE-409", "CSE-401", "মঙ্গলবার"]
+        }
+      },
+      {
+        "id": "kc_class_routine_sem10_wednesday",
+        "data": {
+          "text": "Wednesday class schedule for Batch E-99, Semester 10 (Summer-2025): Period 1 (6:00-6:50) CSE-401 Compiler Design by Md. Ayon Mia. Period 2 (6:50-7:40) CSE-403 Peripherals & Interfacing by Md. Toufiqur Rahman. Period 3 (7:40-8:30) CSE-409 E-Commerce & Web Engineering by Amrita Das Tipu.",
+          "sourceTitle": "Class Routine Semester 10 Summer 2025",
+          "category": "class_routine",
+          "freshness": "2025-05-06",
+          "keywords": ["wednesday", "class", "CSE-401", "CSE-403", "CSE-409", "বুধবার"]
+        }
+      },
+      {
+        "id": "kc_class_routine_sem12_overview",
+        "data": {
+          "text": "Class routine for Batch E-99, CSE Department, 2nd Shift, Semester 12 (Spring-2026). Room 604. Course Coordinator: Md. Maruf Ahmed, Lecturer. Students: 29. Class day: Friday only (3:40 PM - 7:00 PM). Courses: CSE-419 Image Processing, CSE-420 Image Processing Lab, CSE-425 Project Work. Teachers: Md. Muksit Ul Islam (Image Processing & Lab).",
+          "sourceTitle": "Class Routine Semester 12 Spring 2026",
+          "category": "class_routine",
+          "freshness": "2026-01-01",
+          "keywords": ["class", "routine", "semester 12", "spring 2026", "E-99", "CSE", "2nd shift", "image processing", "project work"]
+        }
+      },
+      {
+        "id": "kc_class_routine_sem12_friday",
+        "data": {
+          "text": "Friday class schedule for Batch E-99, Semester 12 (Spring-2026): Period 1-2 (3:40-5:20) CSE-420 Image Processing Lab in Lab-5 by Md. Muksit Ul Islam. Period 3-4 (5:20-7:00) CSE-419 Image Processing in Room 604 by Md. Muksit Ul Islam.",
+          "sourceTitle": "Class Routine Semester 12 Spring 2026",
+          "category": "class_routine",
+          "freshness": "2026-01-01",
+          "keywords": ["friday", "class", "lab", "CSE-420", "CSE-419", "image processing", "শুক্রবার"]
+        }
+      },
+      {
+        "id": "kc_academic_calendar_sem10",
+        "data": {
+          "text": "Academic calendar for Semester 10 (Summer-2025), Batch E-99, CSE: Class Commencement: May 6, 2025. Eid-Ul-Azha break: June 5-12, 2025. 50% Tuition Payment deadline: June 25, 2025. Mid-term Exam: July 2-10, 2025. Mid-term Result: July 13, 2025. Mid-term Retake: July 15-20, 2025. Final Tuition Payment: August 12, 2025. Class Closing: August 15, 2025. Semester Final Exam: August 18-26, 2025. Result Publishing: August 29, 2025. Next Semester Starts: September 1, 2025.",
+          "sourceTitle": "Academic Calendar Summer 2025",
+          "category": "academic_calendar",
+          "freshness": "2025-05-06",
+          "keywords": ["academic", "calendar", "semester 10", "summer 2025", "exam", "midterm", "final", "deadline", "tuition", "payment"]
+        }
+      },
+      {
+        "id": "kc_academic_calendar_sem12",
+        "data": {
+          "text": "Academic calendar for Semester 12 (Spring-2026), Batch E-99, CSE: Class Commencement: January 1, 2026. 50% Tuition Payment deadline: February 8, 2026. Mid-term Exam: February 19, 2026. Mid-term Retake: March 4-7, 2026. Mid-term Result: March 8, 2026. Eid Ul-Fitr break: March 13-22, 2026. Final Tuition Payment: April 8, 2026. Class Closing: April 18, 2026. Semester Final Exam: April 23, 2026. Result Publishing: May 3, 2026. Next Semester Starts: May 2, 2026.",
+          "sourceTitle": "Academic Calendar Spring 2026",
+          "category": "academic_calendar",
+          "freshness": "2026-01-01",
+          "keywords": ["academic", "calendar", "semester 12", "spring 2026", "exam", "midterm", "final", "deadline", "tuition", "payment", "eid"]
+        }
+      },
+      {
+        "id": "kc_mark_distribution_policy",
+        "data": {
+          "text": "Mark distribution for DIU CSE courses: Mid-term Exam 20%, Assignment/Class Study 10%, Class Participation & Presentation 10%, Attendance & Behavior 10%, Semester Final Exam 50%. Total: 100%. This distribution applies to both Semester 10 (Summer-2025) and Semester 12 (Spring-2026).",
+          "sourceTitle": "Mark Distribution Policy",
+          "category": "academic_policy",
+          "freshness": "2025-05-06",
+          "keywords": ["marks", "distribution", "grading", "midterm", "final", "attendance", "assignment", "presentation"]
+        }
+      },
+      {
+        "id": "kc_course_info_sem10",
+        "data": {
+          "text": "Courses for Semester 10, Batch E-99, CSE 2nd Shift: CSE-401 Compiler Design by Md. Ayon Mia (Lecturer), CSE-402 Compiler Design Lab by Md. Ayon Mia (Lecturer), CSE-403 Peripherals & Interfacing by Md. Toufiqur Rahman (Lecturer), CSE-404 Peripherals & Interfacing Lab by Md. Toufiqur Rahman (Lecturer), CSE-409 E-Commerce & Web Engineering by Amrita Das Tipu (Lecturer), CSE-410 E-Commerce & Web Engineering Lab by Amrita Das Tipu (Lecturer). Course Coordinator: Md. Raiyanul Islam.",
+          "sourceTitle": "Course Information Summer 2025",
+          "category": "course_info",
+          "freshness": "2025-05-06",
+          "keywords": ["course", "teacher", "faculty", "CSE-401", "CSE-402", "CSE-403", "CSE-404", "CSE-409", "CSE-410", "compiler", "peripherals", "e-commerce"]
+        }
+      },
+      {
+        "id": "kc_course_info_sem12",
+        "data": {
+          "text": "Courses for Semester 12, Batch E-99, CSE 2nd Shift: CSE-419 Image Processing by Md. Muksit Ul Islam (Lecturer), CSE-420 Image Processing Lab by Md. Muksit Ul Islam (Lecturer), CSE-425 Project Work. Course Coordinator: Md. Maruf Ahmed (Lecturer). Room: 604 (theory), Lab-5 (lab).",
+          "sourceTitle": "Course Information Spring 2026",
+          "category": "course_info",
+          "freshness": "2026-01-01",
+          "keywords": ["course", "teacher", "faculty", "CSE-419", "CSE-420", "CSE-425", "image processing", "project work"]
+        }
+      },
+      {
+        "id": "kc_registrar_contact",
+        "data": {
+          "text": "Deputy Registrar (Academic): Md. Farizul Hoque, Dhaka International University. Cell: 01914-198040. Department website: www.diu.ac/Cse, Email: aminul@diu.ac, Facebook group: https://www.facebook.com/groups/1726307134294635/learning_content",
+          "sourceTitle": "Department Contact Info",
+          "category": "contact_info",
+          "freshness": "2026-01-01",
+          "keywords": ["registrar", "contact", "phone", "email", "website", "facebook", "department"]
+        }
+      }
+    ]
+  }
+}

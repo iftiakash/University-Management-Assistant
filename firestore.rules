@@ -1,0 +1,143 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function roleDoc() {
+      return get(/databases/$(database)/documents/users/$(request.auth.uid));
+    }
+
+    function userRole() {
+      return isSignedIn() && roleDoc().exists() ? roleDoc().data.role : "STUDENT";
+    }
+
+    function isTeacher() {
+      return userRole() == "TEACHER" || userRole() == "ADMIN";
+    }
+
+    function isAdmin() {
+      return userRole() == "ADMIN";
+    }
+
+    function isOwner(uid) {
+      return isSignedIn() && request.auth.uid == uid;
+    }
+
+    match /users/{uid} {
+      allow read: if isOwner(uid) || isAdmin();
+      allow write: if isOwner(uid) || isAdmin();
+    }
+
+    match /departments/{docId} {
+      allow read: if isSignedIn();
+      allow write: if isTeacher();
+    }
+
+    match /notice_sources/{docId} {
+      allow read: if isSignedIn();
+      allow write: if isTeacher();
+    }
+
+    match /class_routines/{docId} {
+      allow read: if isSignedIn();
+      allow write: if isTeacher();
+    }
+
+    match /academic_calendars/{docId} {
+      allow read: if isSignedIn();
+      allow write: if isTeacher();
+    }
+
+    match /exam_schedules/{docId} {
+      allow read: if isSignedIn();
+      allow write: if isTeacher();
+    }
+
+    match /bus_schedules/{docId} {
+      allow read: if isSignedIn();
+      allow write: if isTeacher();
+    }
+
+    match /admission_contacts/{docId} {
+      allow read: if isSignedIn();
+      allow write: if isTeacher();
+    }
+
+    match /faculty_profiles/{docId} {
+      allow read: if isSignedIn();
+      allow write: if isTeacher();
+    }
+
+    match /recent_notifications/{docId} {
+      allow read: if isSignedIn();
+      allow write: if isTeacher();
+    }
+
+    match /club_activities/{docId} {
+      allow read: if isSignedIn();
+      allow write: if isTeacher();
+    }
+
+    match /deadlines/{docId} {
+      allow read: if isSignedIn();
+      allow write: if isTeacher();
+    }
+
+    match /subject_performance/{docId} {
+      allow read: if isSignedIn();
+      allow write: if isTeacher();
+    }
+
+    match /batch_cgpa_stats/{docId} {
+      allow read: if isSignedIn();
+      allow write: if isTeacher();
+    }
+
+    match /learning_insights/{docId} {
+      allow read: if isSignedIn();
+      allow write: if isTeacher();
+    }
+
+    match /results/{docId} {
+      allow read, write: if isTeacher();
+    }
+
+    match /service_tickets/{docId} {
+      allow create: if isSignedIn();
+      allow read: if isSignedIn();
+      allow update: if isTeacher();
+      allow delete: if isAdmin();
+    }
+
+    match /attendance_daily/{docId} {
+      allow read: if isTeacher();
+      allow write: if isTeacher();
+    }
+
+    match /risk_alerts/{docId} {
+      allow read: if isTeacher();
+      allow write: if isTeacher();
+    }
+
+    match /student_term_stats/{docId} {
+      allow read: if isTeacher() || isSignedIn();
+      allow write: if isTeacher();
+    }
+
+    match /roles_permissions/{docId} {
+      allow read: if isSignedIn();
+      allow write: if isAdmin();
+    }
+
+    match /knowledge_chunks/{docId} {
+      allow read: if isSignedIn();
+      allow write: if isTeacher();
+    }
+
+    match /_job_locks/{docId} {
+      allow read, write: if false;
+    }
+  }
+}

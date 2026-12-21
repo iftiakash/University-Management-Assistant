@@ -1,0 +1,23 @@
+{
+  "name": "campusly-functions-node",
+  "private": true,
+  "engines": {
+    "node": "22"
+  },
+  "main": "index.js",
+  "scripts": {
+    "serve": "firebase emulators:start --only functions:node",
+    "deploy": "firebase deploy --only functions:node",
+    "seed:firestore": "node scripts/seed-firestore.js --file ./seed-data/firestore-seed.json",
+    "seed:dry": "node scripts/seed-firestore.js --file ./seed-data/firestore-seed.json --dry-run",
+    "seed:images": "node scripts/seed-firestore.js --file ./seed-data/image-extracted-seed.json --project my-project-1588445621041",
+    "seed:images:dry": "node scripts/seed-firestore.js --file ./seed-data/image-extracted-seed.json --dry-run"
+  },
+  "dependencies": {
+    "axios": "^1.8.4",
+    "dotenv": "^17.4.1",
+    "firebase-admin": "^12.7.0",
+    "firebase-functions": "^7.2.3",
+    "rss-parser": "^3.13.0"
+  }
+}
