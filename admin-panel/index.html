@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Campusly Admin Panel</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <h1>Campusly Admin Console</h1>
+        <p>Production data operations for university assistant</p>
+      </div>
+      <div id="session-info" class="session-info"></div>
+    </header>
+
+    <main class="layout">
+      <section class="card" id="auth-card">
+        <h2>Admin Login</h2>
+        <p>Use a TEACHER or ADMIN account from Firebase Auth.</p>
+        <form id="login-form" class="form-grid">
+          <label>Email
+            <input type="email" id="email" placeholder="admin@youruniversity.edu" required />
+          </label>
+          <label>Password
+            <input type="password" id="password" required />
+          </label>
+          <button type="submit">Sign In</button>
+        </form>
+        <div id="auth-message" class="message"></div>
+      </section>
+
+      <section class="card hidden" id="admin-card">
+        <div class="section-head">
+          <h2>Quick Insert Forms</h2>
+          <button id="logout-btn" class="button-outline">Logout</button>
+        </div>
+
+        <div class="tabs" id="tabs">
+          <button data-tab="notice" class="active">Notice</button>
+          <button data-tab="deadline">Deadline</button>
+          <button data-tab="routine">Routine</button>
+          <button data-tab="exam">Exam</button>
+          <button data-tab="bus">Bus</button>
+          <button data-tab="faculty">Faculty</button>
+          <button data-tab="ticket">Ticket</button>
+        </div>
+
+        <div class="tab-content active" id="tab-notice">
+          <form id="notice-form" class="form-grid">
+            <label>Title<input id="notice-title" required /></label>
+            <label>Audience
+              <select id="notice-audience">
+                <option>Students</option>
+                <option>Teachers</option>
+                <option>All</option>
+              </select>
+            </label>
+            <label>Date<input id="notice-date" type="date" required /></label>
+            <label>Source<input id="notice-source" placeholder="DIU Main Website" required /></label>
+            <label>Source URL<input id="notice-url" placeholder="https://..." /></label>
+            <button type="submit">Save Notice</button>
+          </form>
+        </div>
+
+        <div class="tab-content" id="tab-deadline">
+          <form id="deadline-form" class="form-grid">
+            <label>Title<input id="deadline-title" required /></label>
+            <label>Category<input id="deadline-category" placeholder="Exam" required /></label>
+            <label>Date<input id="deadline-date" type="date" required /></label>
+            <label>Status
+              <select id="deadline-status">
+                <option>open</option>
+                <option>upcoming</option>
+                <option>closed</option>
+              </select>
+            </label>
+            <label>Audience
+              <select id="deadline-audience">
+                <option>students</option>
+                <option>teachers</option>
+                <option>all</option>
+              </select>
+            </label>
+            <button type="submit">Save Deadline</button>
+          </form>
+        </div>
+
+        <div class="tab-content" id="tab-routine">
+          <form id="routine-form" class="form-grid">
+            <label>Department<input id="routine-dept" value="CSE" required /></label>
+            <label>Batch<input id="routine-batch" placeholder="99 Batch" required /></label>
+            <label>Section<input id="routine-section" value="A" /></label>
+            <label>Day<input id="routine-day" placeholder="Friday" required /></label>
+            <label>Time<input id="routine-time" placeholder="9:00-10:20" required /></label>
+            <label>Course Code<input id="routine-code" placeholder="CSE-491" required /></label>
+            <label>Course Title<input id="routine-title" placeholder="Machine Learning" required /></label>
+            <label>Room<input id="routine-room" placeholder="AB4-710" required /></label>
+            <button type="submit">Save Routine</button>
+          </form>
+        </div>
+
+        <div class="tab-content" id="tab-exam">
+          <form id="exam-form" class="form-grid">
+            <label>Term<input id="exam-term" value="Spring 2026" required /></label>
+            <label>Exam Type<input id="exam-type" value="Midterm" required /></label>
+            <label>Batch<input id="exam-batch" placeholder="99" required /></label>
+            <label>Day<input id="exam-day" placeholder="Thursday" required /></label>
+            <label>Date<input id="exam-date" type="date" required /></label>
+            <label>Time<input id="exam-time" placeholder="10:00-12:00" required /></label>
+            <label>Course Code<input id="exam-code" required /></label>
+            <label>Course Title<input id="exam-title" required /></label>
+            <label>Room<input id="exam-room" required /></label>
+            <button type="submit">Save Exam</button>
+          </form>
+        </div>
+
+        <div class="tab-content" id="tab-bus">
+          <form id="bus-form" class="form-grid">
+            <label>Day<input id="bus-day" placeholder="Thursday" required /></label>
+            <label>Departure<input id="bus-departure" placeholder="7:30 AM" required /></label>
+            <label>Route<input id="bus-route" placeholder="Uttara -> DIU" required /></label>
+            <label>Pickup Point<input id="bus-pickup" placeholder="House Building" required /></label>
+            <label>Destination<input id="bus-destination" value="Permanent Campus" required /></label>
+            <label>Bus No<input id="bus-no" placeholder="DIU-07" /></label>
+            <button type="submit">Save Bus Schedule</button>
+          </form>
+        </div>
+
+        <div class="tab-content" id="tab-faculty">
+          <form id="faculty-form" class="form-grid">
+            <label>Name<input id="faculty-name" required /></label>
+            <label>Designation<input id="faculty-designation" required /></label>
+            <label>Department<input id="faculty-dept" placeholder="Department of CSE" required /></label>
+            <label>Email<input id="faculty-email" type="email" required /></label>
+            <label>Phone<input id="faculty-phone" required /></label>
+            <label>Office Room<input id="faculty-room" required /></label>
+            <label>Profile URL<input id="faculty-url" /></label>
+            <button type="submit">Save Faculty</button>
+          </form>
+        </div>
+
+        <div class="tab-content" id="tab-ticket">
+          <form id="ticket-form" class="form-grid">
+            <label>Ticket No<input id="ticket-no" placeholder="SRV-1001" required /></label>
+            <label>Student ID<input id="ticket-student" placeholder="99001" required /></label>
+            <label>Title<input id="ticket-title" required /></label>
+            <label>Department<input id="ticket-dept" placeholder="Registrar" required /></label>
+            <label>Category<input id="ticket-category" placeholder="Transcript" required /></label>
+            <label>Status
+              <select id="ticket-status">
+                <option>open</option>
+                <option>in-progress</option>
+                <option>resolved</option>
+              </select>
+            </label>
+            <label>ETA Date<input id="ticket-eta" type="date" required /></label>
+            <button type="submit">Save Ticket</button>
+          </form>
+        </div>
+
+        <hr />
+        <h3>Generic JSON Writer</h3>
+        <p>Use this for any collection not covered by quick forms.</p>
+        <form id="json-form" class="form-grid">
+          <label>Collection
+            <input id="json-collection" placeholder="attendance_daily" required />
+          </label>
+          <label>Document ID
+            <input id="json-doc-id" placeholder="att_99_2026_02_23" required />
+          </label>
+          <label class="full-width">JSON Data
+            <textarea id="json-body" rows="8" placeholder='{"batch":"99","attendanceRate":0.82}' required></textarea>
+          </label>
+          <button type="submit">Save JSON Document</button>
+        </form>
+
+        <div id="admin-message" class="message"></div>
+      </section>
+
+      <section class="card hidden" id="viewer-card">
+        <div class="section-head">
+          <h2>Collection Viewer</h2>
+          <button id="refresh-viewer" class="button-outline">Refresh</button>
+        </div>
+        <label>Collection
+          <select id="viewer-collection">
+            <option value="recent_notifications">recent_notifications</option>
+            <option value="deadlines">deadlines</option>
+            <option value="class_routines">class_routines</option>
+            <option value="exam_schedules">exam_schedules</option>
+            <option value="bus_schedules">bus_schedules</option>
+            <option value="faculty_profiles">faculty_profiles</option>
+            <option value="service_tickets">service_tickets</option>
+            <option value="attendance_daily">attendance_daily</option>
+            <option value="risk_alerts">risk_alerts</option>
+          </select>
+        </label>
+        <pre id="viewer-output" class="viewer"></pre>
+      </section>
+    </main>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
